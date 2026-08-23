@@ -30,8 +30,8 @@ import { site } from "../data/site";
 
 <style>
   .footer {
-    background: var(--ink);
-    color: #fff;
+    background: var(--footer-bg);
+    color: var(--footer-text);
     margin-top: clamp(5rem, 12vw, 10rem);
     padding: clamp(3.5rem, 8vw, 7rem) 0 1.5rem;
   }
@@ -42,7 +42,7 @@ import { site } from "../data/site";
     align-items: flex-end;
   }
   .eyebrow {
-    color: #91a8ff;
+    color: var(--footer-accent);
     font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.1em;
@@ -65,15 +65,15 @@ import { site } from "../data/site";
     justify-content: space-between;
     gap: 2rem;
     padding-bottom: 0.55rem;
-    border-bottom: 1px solid #4d4d4d;
-    color: #fff;
+    border-bottom: 1px solid var(--footer-line);
+    color: var(--footer-text);
   }
   .footer-links a:hover {
-    color: #9dafef;
+    color: var(--footer-link-hover);
   }
   .footer-bottom {
-    border-top: 1px solid #4d4d4d;
-    color: #aaa;
+    border-top: 1px solid var(--footer-line);
+    color: var(--footer-muted);
     display: flex;
     justify-content: space-between;
     font-size: 0.75rem;
