@@ -6,6 +6,7 @@ export type ProjectLink = {
 export type Project = {
   slug: string;
   title: string;
+  order?: number;
   subtitle?: string;
   description?: string;
   overview?: string;
@@ -22,41 +23,32 @@ export type Project = {
   featured?: boolean;
 };
 
-export const projects: Project[] = [
-  {
-    slug: 'libretorrent',
-    title: 'LibreTorrent',
-    subtitle: 'Open-source torrent client for Android',
-    description:
-      'A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.',
-    overview:
-      'A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.',
-    cover: 'projects/libretorrent/libretorrent-light.png',
-    images: [
-      'projects/libretorrent/libretorrent-light.png',
-      'projects/libretorrent/libretorrent-dark.png',
-    ],
-    category: 'Open Source',
-    role: 'Original author / Android developer',
-    platforms: ['Android'],
-    stack: ['Kotlin', 'Android SDK', 'BitTorrent stack'],
-    tags: ['Android', 'Kotlin', 'Open Source', 'BitTorrent'],
-    keyFeatures: [
-      'Torrent and magnet downloads',
-      'File selection',
-      'RSS',
-      'Torrent statistics',
-      'Peer and tracker information',
-      'Filtering and sorting',
-      'Light and dark themes',
-    ],
-    links: [
-      { label: 'GitHub', href: 'https://github.com/proninyaroslav/libretorrent' },
-      { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=org.proninyaroslav.libretorrent' },
-    ],
-    featured: true,
-  },
-];
+const projectFiles = import.meta.glob('./projects/*.json', {
+  eager: true,
+  import: 'default',
+}) as Record<string, Project>;
+
+const seenSlugs = new Set<string>();
+
+export const projects = Object.entries(projectFiles)
+  .sort(([firstPath, firstProject], [secondPath, secondProject]) => {
+    const firstOrder = firstProject.order ?? Number.POSITIVE_INFINITY;
+    const secondOrder = secondProject.order ?? Number.POSITIVE_INFINITY;
+
+    return firstOrder - secondOrder || firstPath.localeCompare(secondPath);
+  })
+  .map(([filePath, project]) => {
+    if (!project.slug || !project.title) {
+      throw new Error(`Project file ${filePath} must include both slug and title.`);
+    }
+
+    if (seenSlugs.has(project.slug)) {
+      throw new Error(`Duplicate project slug: ${project.slug}.`);
+    }
+
+    seenSlugs.add(project.slug);
+    return project;
+  });
 
 export const featuredProjects = projects.filter((project) => project.featured === true);
 

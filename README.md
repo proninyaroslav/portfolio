@@ -1,6 +1,6 @@
 # Yaroslav Pronin — portfolio
 
-Minimal static portfolio built with Astro, TypeScript and scoped CSS. It is designed to be simple to maintain: projects live in one typed data file and every project automatically receives a static URL.
+Minimal static portfolio built with Astro, TypeScript and scoped CSS. It is designed to be simple to maintain: each project lives in its own JSON file and automatically receives a static URL.
 
 ## Requirements
 
@@ -28,8 +28,9 @@ The generated static site is in `dist/`.
 ## Content to replace
 
 - `src/data/site.ts` — GitHub, email and Telegram URLs; update the placeholder GitHub account before publishing.
-- `src/data/projects.ts` — project metadata, links, tags and images. Only `slug` and `title` are required; add another object to the `projects` array to create another `/projects/<slug>` page.
-- `public/projects/` — project images. Keep image paths in `src/data/projects.ts` aligned with the files.
+- `src/data/projects/` — one JSON file per project. Only `slug` and `title` are required; add a file such as `my-project.json` to create `/projects/my-project` at build time. Use the optional numeric `order` field to control the list order manually; projects without it appear after ordered projects and are sorted by filename.
+- `src/data/projects.ts` — the shared TypeScript contract and build-time loader. It fails the build for missing required fields or duplicate slugs.
+- `public/projects/` — project images. Keep image paths in the matching JSON file aligned with the files.
 - `astro.config.mjs` — production site URL (or pass it through `SITE_URL`).
 
 ## GitHub Pages
