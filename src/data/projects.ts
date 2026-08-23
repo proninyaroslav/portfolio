@@ -3,24 +3,31 @@ export type ProjectLink = {
   href: string;
 };
 
-export type Project = {
-  slug: string;
-  title: string;
-  order?: number;
+import type { Locale } from "./i18n";
+
+export type ProjectContent = {
+  title?: string;
   subtitle?: string;
   description?: string;
   overview?: string;
-  cover?: string;
   category?: string;
-  year?: string;
   role?: string;
   platforms?: string[];
   stack?: string[];
   tags?: string[];
   keyFeatures?: string[];
   links?: ProjectLink[];
+};
+
+export type Project = ProjectContent & {
+  slug: string;
+  title: string;
+  order?: number;
+  cover?: string;
+  year?: string;
   images?: string[];
   featured?: boolean;
+  locales?: Partial<Record<Locale, ProjectContent>>;
 };
 
 const projectFiles = import.meta.glob('./projects/*.json', {
@@ -54,4 +61,8 @@ export const featuredProjects = projects.filter((project) => project.featured ==
 
 export function getProject(slug: string) {
   return projects.find((project) => project.slug === slug);
+}
+
+export function localizeProject(project: Project, locale: Locale): Project {
+  return { ...project, ...project.locales?.[locale] };
 }

@@ -1,0 +1,42 @@
+---
+import ProjectCard from "../../components/ProjectCard.astro";
+import { getCopy, locales, type Locale } from "../../data/i18n";
+import { featuredProjects, localizeProject } from "../../data/projects";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+
+export function getStaticPaths() {
+  return locales.map((locale) => ({ params: { locale }, props: { locale } }));
+}
+
+const { locale } = Astro.props as { locale: Locale };
+const copy = getCopy(locale);
+const projects = featuredProjects.map((project) => localizeProject(project, locale));
+---
+
+<BaseLayout locale={locale} path="/" description={copy.home.description}>
+  <section class="shell hero">
+    <p class="eyebrow">{copy.name}</p>
+    <h1>{copy.home.heroLead}<br /><span>{copy.home.heroAccent}</span></h1>
+    <div class="hero-bottom"><p>{copy.home.technologies}</p><p>{copy.home.description}<br />{copy.home.development}</p></div>
+  </section>
+
+  <section id="projects" class="shell projects">
+    <div class="section-heading"><p class="eyebrow">{copy.home.selectedWork}</p><p>01—{String(projects.length).padStart(2, "0")}</p></div>
+    {projects.map((project) => <ProjectCard project={project} locale={locale} />)}
+  </section>
+
+  <section id="about" class="shell about">
+    <p class="eyebrow">{copy.home.about}</p>
+    <div class="about-content"><h2>{copy.home.aboutTitle}</h2><div><p>{copy.home.aboutText}</p><ul>{copy.home.areas.map(([label, value]) => <li>{label} <span>{value}</span></li>)}</ul></div></div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero { padding: clamp(4.5rem, 10vw, 9rem) 0 clamp(4.5rem, 8vw, 7.5rem); }
+  .eyebrow { color: var(--accent); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin: 0; }
+  h1 { max-width: 60rem; margin: 1.5rem 0 0; font-size: clamp(3.3rem, 7.6vw, 8rem); letter-spacing: -0.075em; line-height: 0.88; } h1 span { color: var(--soft); }
+  .hero-bottom { margin-top: clamp(2.5rem, 7vw, 6.5rem); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; color: var(--muted); line-height: 1.55; } .hero-bottom p { margin: 0; } .hero-bottom p:first-child { color: var(--ink); font-weight: 600; }
+  .section-heading { border-top: 1px solid var(--line); padding-top: 1.1rem; display: flex; justify-content: space-between; color: var(--soft); font-size: 0.8rem; } .section-heading .eyebrow { color: var(--ink); }
+  .about { padding-top: clamp(5rem, 11vw, 10rem); } .about-content { border-top: 1px solid var(--line); margin-top: 1.1rem; padding-top: 2.4rem; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(3rem, 10vw, 10rem); } .about h2 { margin: 0; max-width: 39rem; font-size: clamp(2rem, 4vw, 4.25rem); line-height: 0.98; letter-spacing: -0.06em; } .about-content p { color: var(--muted); line-height: 1.65; margin-top: 0.35rem; } .about ul { padding: 0; margin: 2rem 0 0; list-style: none; border-top: 1px solid var(--line); } .about li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); font-size: 0.88rem; } .about li span { color: var(--muted); text-align: right; }
+  @media (max-width: 700px) { .hero { padding-top: 3.5rem; } .hero-bottom, .about-content { grid-template-columns: 1fr; } .hero-bottom { gap: 1rem; } .about-content { gap: 2rem; padding-top: 1.7rem; } }
+</style>

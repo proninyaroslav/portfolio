@@ -1,10 +1,13 @@
 ---
+import { getCopy, type Locale } from "../data/i18n";
 interface Props {
   images: string[];
   title: string;
   spaced?: boolean;
+  locale: Locale;
 }
-const { images, title, spaced = false } = Astro.props;
+const { images, title, spaced = false, locale } = Astro.props;
+const copy = getCopy(locale);
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
@@ -16,7 +19,7 @@ const base = import.meta.env.BASE_URL.endsWith("/")
       <figure>
         <img
           src={`${base}${image}`}
-          alt={`${title} application screen ${index + 1}`}
+          alt={copy.project.screen(title, index + 1)}
           loading="lazy"
         />
       </figure>

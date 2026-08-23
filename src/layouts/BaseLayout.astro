@@ -1,21 +1,27 @@
 ---
 import Footer from "../components/Footer.astro";
 import Header from "../components/Header.astro";
+import { getCopy, locales, type Locale } from "../data/i18n";
 import { site } from "../data/site";
 
 interface Props {
+  locale: Locale;
+  path: string;
   title?: string;
   description?: string;
 }
-const { title = site.name, description = site.description } = Astro.props;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const { locale, path, title, description = site.description } = Astro.props;
+const copy = getCopy(locale);
+const pageTitle = title ?? copy.name;
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+const localizedPath = (targetLocale: Locale) => `${base}${targetLocale}${path === "/" ? "/" : path}`;
+const canonical = new URL(localizedPath(locale), Astro.site);
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={locale}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -24,17 +30,18 @@ const base = import.meta.env.BASE_URL.endsWith("/")
     <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <link rel="canonical" href={canonical} />
+    {locales.map((alternateLocale) => <link rel="alternate" hreflang={alternateLocale} href={new URL(localizedPath(alternateLocale), Astro.site)} />)}
     <meta name="description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
   </head>
   <body>
-    <Header />
+    <Header locale={locale} path={path} />
     <main><slot /></main>
-    <Footer />
+    <Footer locale={locale} />
   </body>
 </html>
 

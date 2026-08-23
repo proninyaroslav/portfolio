@@ -1,0 +1,17 @@
+---
+import { isLocale, locales, type Locale } from "../../../data/i18n";
+import { localizeProject, projects } from "../../../data/projects";
+import ProjectLayout from "../../../layouts/ProjectLayout.astro";
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => projects.map((project) => ({
+    params: { locale, slug: project.slug },
+    props: { locale, project: localizeProject(project, locale) },
+  })));
+}
+
+const { locale, project } = Astro.props as { locale: Locale; project: ReturnType<typeof localizeProject> };
+if (!isLocale(locale)) return Astro.redirect("/");
+---
+
+<ProjectLayout project={project} locale={locale} />

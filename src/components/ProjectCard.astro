@@ -1,14 +1,17 @@
 ---
+import { getCopy, type Locale } from "../data/i18n";
 import type { Project } from "../data/projects";
 
 interface Props {
   project: Project;
+  locale: Locale;
 }
-const { project } = Astro.props;
+const { project, locale } = Astro.props;
+const copy = getCopy(locale);
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
-const projectUrl = `${base}projects/${project.slug}`;
+const projectUrl = `${base}${locale}/projects/${project.slug}`;
 const projectMeta = [project.category, project.year]
   .filter(Boolean)
   .join(" · ");
@@ -31,7 +34,7 @@ const hasCover = Boolean(project.cover);
       ) : null
     }
     <a class="project-link" href={projectUrl}
-      >View project <span aria-hidden="true">→</span></a
+      >{copy.project.view} <span aria-hidden="true">→</span></a
     >
   </div>
   {
@@ -39,11 +42,11 @@ const hasCover = Boolean(project.cover);
       <a
         class="project-image"
         href={projectUrl}
-        aria-label={`View ${project.title} project`}
+        aria-label={`${copy.project.view}: ${project.title}`}
       >
         <img
           src={`${base}${project.cover}`}
-          alt={`${project.title} project preview`}
+          alt={copy.project.preview(project.title)}
           loading="eager"
         />
       </a>

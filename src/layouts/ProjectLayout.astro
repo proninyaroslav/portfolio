@@ -1,22 +1,26 @@
 ---
+import { getCopy, type Locale } from "../data/i18n";
 import ProjectGallery from "../components/ProjectGallery.astro";
 import type { Project } from "../data/projects";
 import BaseLayout from "./BaseLayout.astro";
 
 interface Props {
   project: Project;
+  locale: Locale;
 }
-const { project } = Astro.props;
+const { project, locale } = Astro.props;
+const copy = getCopy(locale);
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
 const headerMeta = [project.category, project.year].filter(Boolean).join(" · ");
 const overview = project.overview ?? project.description;
-const metadata = [
-  { label: "Role", value: project.role },
-  { label: "Platforms", value: project.platforms?.join(" · ") },
-  { label: "Stack", value: project.stack?.join(" · ") },
-].filter((item): item is { label: string; value: string } =>
+const metadataItems: { label: string; value: string | undefined }[] = [
+  { label: copy.project.role, value: project.role },
+  { label: copy.project.platforms, value: project.platforms?.join(" · ") },
+  { label: copy.project.stack, value: project.stack?.join(" · ") },
+];
+const metadata = metadataItems.filter((item): item is { label: string; value: string } =>
   Boolean(item.value),
 );
 const hasOverview = Boolean(overview);
@@ -29,12 +33,14 @@ const hasContentBeforeGallery =
 ---
 
 <BaseLayout
-  title={`${project.title} — Yaroslav Pronin`}
+  title={`${project.title} — ${copy.name}`}
   description={project.description ?? project.overview}
+  locale={locale}
+  path={`/projects/${project.slug}`}
 >
   <article class="shell project">
     <header class="project-header">
-      <a class="back" href={`${base}#projects`}>← All projects</a>
+      <a class="back" href={`${base}${locale}/#projects`}>{copy.project.back}</a>
       {headerMeta && <p class="eyebrow">{headerMeta}</p>}
       <h1>{project.title}</h1>
       {project.subtitle && <p class="subtitle">{project.subtitle}</p>}
@@ -44,7 +50,7 @@ const hasContentBeforeGallery =
         <div class="hero-image">
           <img
             src={`${base}${project.cover}`}
-            alt={`${project.title} project preview`}
+            alt={copy.project.preview(project.title)}
           />
         </div>
       )
@@ -59,7 +65,7 @@ const hasContentBeforeGallery =
         >
           {hasOverview && (
             <div class="intro">
-              <h2>Overview</h2>
+              <h2>{copy.project.overview}</h2>
               <p>{overview}</p>
             </div>
           )}
@@ -80,7 +86,7 @@ const hasContentBeforeGallery =
       project.keyFeatures?.length ? (
         <section class="features">
           <>
-            <h2>Key features</h2>
+            <h2>{copy.project.features}</h2>
             <ul>
               {project.keyFeatures.map((feature) => (
                 <li>{feature}</li>
@@ -99,7 +105,7 @@ const hasContentBeforeGallery =
           ]}
         >
           <>
-            <h2>Links</h2>
+            <h2>{copy.project.links}</h2>
             <div>
               {project.links.map((link) => (
                 <a
@@ -121,6 +127,7 @@ const hasContentBeforeGallery =
           images={project.images}
           title={project.title}
           spaced={hasContentBeforeGallery}
+          locale={locale}
         />
       ) : null
     }

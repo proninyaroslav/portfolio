@@ -1,22 +1,26 @@
 ---
+import { getCopy, localeStorageKey, type Locale } from "../data/i18n";
 import { site } from "../data/site";
+interface Props { locale: Locale; path: string }
+const { locale, path } = Astro.props;
+const copy = getCopy(locale);
 const base = import.meta.env.BASE_URL.endsWith("/")
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+const localizedPath = (targetLocale: Locale) => `${base}${targetLocale}${path === "/" ? "/" : path}`;
+const localeHomePath = `${base}${locale}/`;
 ---
 
 <header class="header">
   <div class="shell header-inner">
-    <a class="wordmark" href={base}>{site.name}</a>
+    <a class="wordmark" href={localeHomePath}>{copy.name}</a>
     <nav aria-label="Primary navigation">
-      <a href={`${base}#projects`}>Projects</a>
-      <a href={`${base}#about`}>About</a>
-      <a href={site.links.github} target="_blank" rel="noreferrer">GitHub</a>
-      <a href={`${base}#contact`}>Contact</a>
+      <a href={`${localeHomePath}#projects`}>{copy.navigation.projects}</a>
+      <a href={`${localeHomePath}#about`}>{copy.navigation.about}</a>
+      <a href={site.links.github} target="_blank" rel="noreferrer">{copy.navigation.github}</a>
+      <a href={`${localeHomePath}#contact`}>{copy.navigation.contact}</a>
     </nav>
-    <span class="locale" aria-label="Language switcher placeholder"
-      ><strong>EN</strong><span>/</span> RU</span
-    >
+    <span class="locale" aria-label="Language switcher"><a class:list={["locale-link", { active: locale === "en" }]} data-locale="en" href={localizedPath("en")} aria-current={locale === "en" ? "page" : undefined}>EN</a><span>/</span><a class:list={["locale-link", { active: locale === "ru" }]} data-locale="ru" href={localizedPath("ru")} aria-current={locale === "ru" ? "page" : undefined}>RU</a></span>
   </div>
 </header>
 
@@ -54,7 +58,7 @@ const base = import.meta.env.BASE_URL.endsWith("/")
     letter-spacing: 0.06em;
     white-space: nowrap;
   }
-  .locale strong {
+  .locale-link.active {
     color: var(--ink);
     font-weight: 650;
   }
@@ -81,3 +85,15 @@ const base = import.meta.env.BASE_URL.endsWith("/")
     }
   }
 </style>
+
+<script is:inline define:vars={{ localeStorageKey }}>
+  document.querySelectorAll("[data-locale]").forEach((link) => {
+    link.addEventListener("click", () => {
+      try {
+        localStorage.setItem(localeStorageKey, link.dataset.locale);
+      } catch {
+        // Navigation still works when storage is unavailable.
+      }
+    });
+  });
+</script>

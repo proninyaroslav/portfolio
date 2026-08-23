@@ -25,6 +25,13 @@ npm run preview
 
 The generated static site is in `dist/`.
 
+## Languages
+
+- `/` is a minimal entry point: it redirects to `/ru/` when the browser prefers a Russian locale, otherwise to `/en/`.
+- A manual selection in the header is stored under `portfolio-locale` and takes priority on future visits to `/`.
+- `/en/...` and `/ru/...` are static, canonical pages. Opening either URL directly never changes the stored preference.
+- UI text is in `src/data/i18n.ts`; per-project Russian text can be added in the `locales.ru` object of its JSON file.
+
 ## Content to replace
 
 - `src/data/site.ts` — GitHub, email and Telegram URLs; update the placeholder GitHub account before publishing.

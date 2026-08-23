@@ -1,12 +1,16 @@
 ---
+import { getCopy, type Locale } from "../data/i18n";
 import { site } from "../data/site";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const copy = getCopy(locale);
 ---
 
 <footer id="contact" class="footer">
   <div class="shell footer-inner">
     <div>
-      <p class="eyebrow">Contact</p>
-      <h2>Let’s make something<br />useful.</h2>
+      <p class="eyebrow">{copy.footer.contact}</p>
+      <h2>{copy.footer.heading}<br />{copy.footer.headingAccent}</h2>
     </div>
     <div class="footer-links">
       <a href={site.links.github} target="_blank" rel="noreferrer"
@@ -22,8 +26,8 @@ import { site } from "../data/site";
     </div>
   </div>
   <div class="shell footer-bottom">
-    <span>© {new Date().getFullYear()} {site.name}</span><span
-      >Built with Astro</span
+    <span>© {new Date().getFullYear()} {copy.name}</span><span
+      >{copy.footer.builtWith}</span
     >
   </div>
 </footer>
