@@ -1,6 +1,8 @@
 ---
-import { site } from '../data/site';
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+import { site } from "../data/site";
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
 <header class="header">
@@ -12,23 +14,70 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       <a href={site.links.github} target="_blank" rel="noreferrer">GitHub</a>
       <a href={`${base}#contact`}>Contact</a>
     </nav>
-    <span class="locale" aria-label="Language switcher placeholder"><strong>EN</strong><span>/</span> RU</span>
+    <span class="locale" aria-label="Language switcher placeholder"
+      ><strong>EN</strong><span>/</span> RU</span
+    >
   </div>
 </header>
 
 <style>
-  .header { border-bottom: 1px solid var(--line); }
-  .header-inner { min-height: 76px; display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 2rem; }
-  .wordmark { font-size: .92rem; font-weight: 650; letter-spacing: -.02em; color: var(--ink); }
-  nav { display: flex; gap: 1.35rem; }
-  nav a, .locale { color: var(--muted); font-size: .85rem; }
-  nav a:hover { color: var(--accent); }
-  .locale { font-size: .74rem; letter-spacing: .06em; white-space: nowrap; }
-  .locale strong { color: var(--ink); font-weight: 650; }
-  .locale span { padding: 0 .2rem; color: var(--soft); }
+  .header {
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    min-height: 76px;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 2rem;
+  }
+  .wordmark {
+    font-size: 0.92rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  nav {
+    display: flex;
+    gap: 1.35rem;
+  }
+  nav a,
+  .locale {
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  nav a:hover {
+    color: var(--accent);
+  }
+  .locale {
+    font-size: 0.74rem;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+  }
+  .locale strong {
+    color: var(--ink);
+    font-weight: 650;
+  }
+  .locale span {
+    padding: 0 0.2rem;
+    color: var(--soft);
+  }
   @media (max-width: 680px) {
-    .header-inner { min-height: auto; padding-top: 1rem; padding-bottom: 1rem; grid-template-columns: 1fr auto; gap: .9rem; }
-    nav { grid-row: 2; grid-column: 1 / -1; justify-content: space-between; gap: .6rem; }
-    nav a { font-size: .79rem; }
+    .header-inner {
+      min-height: auto;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      grid-template-columns: 1fr auto;
+      gap: 0.9rem;
+    }
+    nav {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    nav a {
+      font-size: 0.79rem;
+    }
   }
 </style>

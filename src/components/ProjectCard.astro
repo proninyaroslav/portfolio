@@ -1,49 +1,155 @@
 ---
-import type { Project } from '../data/projects';
+import type { Project } from "../data/projects";
 
-interface Props { project: Project }
+interface Props {
+  project: Project;
+}
 const { project } = Astro.props;
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 const projectUrl = `${base}projects/${project.slug}`;
-const projectMeta = [project.category, project.year].filter(Boolean).join(' · ');
+const projectMeta = [project.category, project.year]
+  .filter(Boolean)
+  .join(" · ");
 const hasCover = Boolean(project.cover);
 ---
 
-<article class:list={['project-card', { 'has-cover': hasCover }]}>
+<article class:list={["project-card", { "has-cover": hasCover }]}>
   <div class="project-copy">
     {projectMeta && <p class="eyebrow">{projectMeta}</p>}
     <h3>{project.title}</h3>
     {project.subtitle && <p class="subtitle">{project.subtitle}</p>}
     {project.description && <p class="description">{project.description}</p>}
-    {project.tags?.length ? <ul class="tags" aria-label="Project technologies">
-      {project.tags.map((tag) => <li>{tag}</li>)}
-    </ul> : null}
-    <a class="project-link" href={projectUrl}>View project <span aria-hidden="true">→</span></a>
+    {
+      project.tags?.length ? (
+        <ul class="tags" aria-label="Project technologies">
+          {project.tags.map((tag) => (
+            <li>{tag}</li>
+          ))}
+        </ul>
+      ) : null
+    }
+    <a class="project-link" href={projectUrl}
+      >View project <span aria-hidden="true">→</span></a
+    >
   </div>
-  {project.cover && <a class="project-image" href={projectUrl} aria-label={`View ${project.title} project`}>
-    <img src={`${base}${project.cover}`} alt={`${project.title} project preview`} loading="eager" />
-  </a>}
+  {
+    project.cover && (
+      <a
+        class="project-image"
+        href={projectUrl}
+        aria-label={`View ${project.title} project`}
+      >
+        <img
+          src={`${base}${project.cover}`}
+          alt={`${project.title} project preview`}
+          loading="eager"
+        />
+      </a>
+    )
+  }
 </article>
 
 <style>
-  .project-card { padding: 4.5rem 0; border-top: 1px solid var(--line); }
-  .project-card.has-cover { display: grid; grid-template-columns: minmax(230px, .72fr) minmax(0, 1.28fr); gap: clamp(2rem, 6vw, 7.5rem); align-items: center; }
-  .project-copy { max-width: 31rem; }
-  .eyebrow { color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 1.1rem; }
-  h3 { font-size: clamp(2rem, 3.4vw, 3.75rem); line-height: .98; letter-spacing: -.055em; margin: 0; }
-  .subtitle { margin: 1rem 0 0; font-size: 1.05rem; font-weight: 540; letter-spacing: -.02em; }
-  .description { color: var(--muted); line-height: 1.65; margin: 1.25rem 0 0; }
-  .tags { display: flex; flex-wrap: wrap; gap: .5rem .9rem; padding: 0; margin: 1.7rem 0; list-style: none; color: var(--muted); font-size: .8rem; }
-  .tags li + li::before { content: '·'; color: var(--soft); margin-right: .9rem; }
-  .project-link { display: inline-flex; gap: .5rem; color: var(--ink); font-weight: 650; font-size: .9rem; border-bottom: 1px solid var(--ink); padding-bottom: .22rem; }
-  .project-link:hover { color: var(--accent); border-color: var(--accent); }
-  .project-image { display: grid; place-items: center; overflow: hidden; background: #f2f2f1; aspect-ratio: 1.17; }
-  .project-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .45s ease; }
-  .project-image:hover img { transform: scale(1.015); }
+  .project-card {
+    padding: 4.5rem 0;
+    border-top: 1px solid var(--line);
+  }
+  .project-card.has-cover {
+    display: grid;
+    grid-template-columns: minmax(230px, 0.72fr) minmax(0, 1.28fr);
+    gap: clamp(2rem, 6vw, 7.5rem);
+    align-items: center;
+  }
+  .project-copy {
+    max-width: 31rem;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 1.1rem;
+  }
+  h3 {
+    font-size: clamp(2rem, 3.4vw, 3.75rem);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+    margin: 0;
+  }
+  .subtitle {
+    margin: 1rem 0 0;
+    font-size: 1.05rem;
+    font-weight: 540;
+    letter-spacing: -0.02em;
+  }
+  .description {
+    color: var(--muted);
+    line-height: 1.65;
+    margin: 1.25rem 0 0;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 0.9rem;
+    padding: 0;
+    margin: 1.7rem 0;
+    list-style: none;
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+  .tags li + li::before {
+    content: "·";
+    color: var(--soft);
+    margin-right: 0.9rem;
+  }
+  .project-link {
+    display: inline-flex;
+    gap: 0.5rem;
+    color: var(--ink);
+    font-weight: 650;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 0.22rem;
+  }
+  .project-link:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .project-image {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #f2f2f1;
+    aspect-ratio: 1.17;
+  }
+  .project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.45s ease;
+  }
+  .project-image:hover img {
+    transform: scale(1.015);
+  }
   @media (max-width: 760px) {
-    .project-card { padding: 3.25rem 0; }
-    .project-card.has-cover { grid-template-columns: 1fr; gap: 2rem; }
-    .project-image { order: -1; aspect-ratio: 1 / .88; }
-    .project-image img { object-fit: cover; }
+    .project-card {
+      padding: 3.25rem 0;
+    }
+    .project-card.has-cover {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    .project-image {
+      order: -1;
+      aspect-ratio: 1 / 0.88;
+    }
+    .project-image img {
+      object-fit: cover;
+    }
   }
 </style>

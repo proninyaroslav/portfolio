@@ -1,5 +1,5 @@
 ---
-import { site } from '../data/site';
+import { site } from "../data/site";
 ---
 
 <footer id="contact" class="footer">
@@ -9,22 +9,87 @@ import { site } from '../data/site';
       <h2>Let’s make something<br />useful.</h2>
     </div>
     <div class="footer-links">
-      <a href={site.links.github} target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      <a href={site.links.github} target="_blank" rel="noreferrer"
+        >GitHub <span>↗</span></a
+      >
+      <a href={site.links.kwork} target="_blank" rel="noreferrer"
+        >KWork <span>↗</span></a
+      >
+      <a href={site.links.telegram} target="_blank" rel="noreferrer"
+        >Telegram <span>↗</span></a
+      >
       <a href={site.links.email}>Email <span>↗</span></a>
-      <a href={site.links.telegram} target="_blank" rel="noreferrer">Telegram <span>↗</span></a>
     </div>
   </div>
-  <div class="shell footer-bottom"><span>© {new Date().getFullYear()} {site.name}</span><span>Built with Astro</span></div>
+  <div class="shell footer-bottom">
+    <span>© {new Date().getFullYear()} {site.name}</span><span
+      >Built with Astro</span
+    >
+  </div>
 </footer>
 
 <style>
-  .footer { background: var(--ink); color: #fff; margin-top: clamp(5rem, 12vw, 10rem); padding: clamp(3.5rem, 8vw, 7rem) 0 1.5rem; }
-  .footer-inner { display: flex; justify-content: space-between; gap: 2rem; align-items: flex-end; }
-  .eyebrow { color: #91a8ff; font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; margin: 0 0 1rem; }
-  h2 { font-size: clamp(2.4rem, 5vw, 5.2rem); letter-spacing: -.06em; line-height: .94; margin: 0; }
-  .footer-links { display: grid; gap: .9rem; min-width: 11rem; }
-  .footer-links a { display: flex; justify-content: space-between; gap: 2rem; padding-bottom: .55rem; border-bottom: 1px solid #4d4d4d; color: #fff; }
-  .footer-links a:hover { color: #9dafef; }
-  .footer-bottom { border-top: 1px solid #4d4d4d; color: #aaa; display: flex; justify-content: space-between; font-size: .75rem; margin-top: 4rem; padding-top: 1rem; }
-  @media (max-width: 600px) { .footer-inner { display: grid; align-items: start; } .footer-links { width: 100%; } .footer-bottom { margin-top: 3rem; } }
+  .footer {
+    background: var(--ink);
+    color: #fff;
+    margin-top: clamp(5rem, 12vw, 10rem);
+    padding: clamp(3.5rem, 8vw, 7rem) 0 1.5rem;
+  }
+  .footer-inner {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    align-items: flex-end;
+  }
+  .eyebrow {
+    color: #91a8ff;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    margin: 0 0 1rem;
+  }
+  h2 {
+    font-size: clamp(2.4rem, 5vw, 5.2rem);
+    letter-spacing: -0.06em;
+    line-height: 0.94;
+    margin: 0;
+  }
+  .footer-links {
+    display: grid;
+    gap: 0.9rem;
+    min-width: 11rem;
+  }
+  .footer-links a {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid #4d4d4d;
+    color: #fff;
+  }
+  .footer-links a:hover {
+    color: #9dafef;
+  }
+  .footer-bottom {
+    border-top: 1px solid #4d4d4d;
+    color: #aaa;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    margin-top: 4rem;
+    padding-top: 1rem;
+  }
+  @media (max-width: 600px) {
+    .footer-inner {
+      display: grid;
+      align-items: start;
+    }
+    .footer-links {
+      width: 100%;
+    }
+    .footer-bottom {
+      margin-top: 3rem;
+    }
+  }
 </style>

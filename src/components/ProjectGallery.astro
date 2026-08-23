@@ -1,21 +1,52 @@
 ---
-interface Props { images: string[]; title: string; spaced?: boolean }
+interface Props {
+  images: string[];
+  title: string;
+  spaced?: boolean;
+}
 const { images, title, spaced = false } = Astro.props;
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
-<section class:list={['gallery', { spaced }]} aria-label={`${title} gallery`}>
-  {images.map((image, index) => (
-    <figure>
-      <img src={`${base}${image}`} alt={`${title} application screen ${index + 1}`} loading="lazy" />
-    </figure>
-  ))}
+<section class:list={["gallery", { spaced }]} aria-label={`${title} gallery`}>
+  {
+    images.map((image, index) => (
+      <figure>
+        <img
+          src={`${base}${image}`}
+          alt={`${title} application screen ${index + 1}`}
+          loading="lazy"
+        />
+      </figure>
+    ))
+  }
 </section>
 
 <style>
-  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .gallery.spaced { margin-top: clamp(4rem, 10vw, 9rem); }
-  figure { margin: 0; background: #f1f1f0; overflow: hidden; }
-  img { display: block; width: 100%; height: auto; }
-  @media (max-width: 600px) { .gallery { grid-template-columns: 1fr; gap: .75rem; } }
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .gallery.spaced {
+    margin-top: clamp(4rem, 10vw, 9rem);
+  }
+  figure {
+    margin: 0;
+    background: #f1f1f0;
+    overflow: hidden;
+  }
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  @media (max-width: 600px) {
+    .gallery {
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+  }
 </style>
