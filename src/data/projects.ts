@@ -6,18 +6,20 @@ export type ProjectLink = {
 export type Project = {
   slug: string;
   title: string;
-  subtitle: string;
-  description: string;
-  cover: string;
-  images: string[];
-  year: string;
-  role: string;
-  platforms: string[];
-  stack: string[];
-  tags: string[];
-  features: string[];
-  links: ProjectLink[];
-  featured: boolean;
+  subtitle?: string;
+  description?: string;
+  overview?: string;
+  cover?: string;
+  category?: string;
+  year?: string;
+  role?: string;
+  platforms?: string[];
+  stack?: string[];
+  tags?: string[];
+  keyFeatures?: string[];
+  links?: ProjectLink[];
+  images?: string[];
+  featured?: boolean;
 };
 
 export const projects: Project[] = [
@@ -27,17 +29,19 @@ export const projects: Project[] = [
     subtitle: 'Open-source torrent client for Android',
     description:
       'A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.',
+    overview:
+      'A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.',
     cover: 'projects/libretorrent/libretorrent-light.png',
     images: [
       'projects/libretorrent/libretorrent-light.png',
       'projects/libretorrent/libretorrent-dark.png',
     ],
-    year: 'Open Source',
+    category: 'Open Source',
     role: 'Original author / Android developer',
     platforms: ['Android'],
     stack: ['Kotlin', 'Android SDK', 'BitTorrent stack'],
     tags: ['Android', 'Kotlin', 'Open Source', 'BitTorrent'],
-    features: [
+    keyFeatures: [
       'Torrent and magnet downloads',
       'File selection',
       'RSS',
@@ -54,7 +58,7 @@ export const projects: Project[] = [
   },
 ];
 
-export const featuredProjects = projects.filter((project) => project.featured);
+export const featuredProjects = projects.filter((project) => project.featured === true);
 
 export function getProject(slug: string) {
   return projects.find((project) => project.slug === slug);

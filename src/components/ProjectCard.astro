@@ -5,26 +5,29 @@ interface Props { project: Project }
 const { project } = Astro.props;
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const projectUrl = `${base}projects/${project.slug}`;
+const projectMeta = [project.category, project.year].filter(Boolean).join(' · ');
+const hasCover = Boolean(project.cover);
 ---
 
-<article class="project-card">
+<article class:list={['project-card', { 'has-cover': hasCover }]}>
   <div class="project-copy">
-    <p class="eyebrow">{project.year}</p>
+    {projectMeta && <p class="eyebrow">{projectMeta}</p>}
     <h3>{project.title}</h3>
-    <p class="subtitle">{project.subtitle}</p>
-    <p class="description">{project.description}</p>
-    <ul class="tags" aria-label="Project technologies">
+    {project.subtitle && <p class="subtitle">{project.subtitle}</p>}
+    {project.description && <p class="description">{project.description}</p>}
+    {project.tags?.length ? <ul class="tags" aria-label="Project technologies">
       {project.tags.map((tag) => <li>{tag}</li>)}
-    </ul>
+    </ul> : null}
     <a class="project-link" href={projectUrl}>View project <span aria-hidden="true">→</span></a>
   </div>
-  <a class="project-image" href={projectUrl} aria-label={`View ${project.title} project`}>
-    <img src={`${base}${project.cover}`} alt="LibreTorrent Android application screens" loading="eager" />
-  </a>
+  {project.cover && <a class="project-image" href={projectUrl} aria-label={`View ${project.title} project`}>
+    <img src={`${base}${project.cover}`} alt={`${project.title} project preview`} loading="eager" />
+  </a>}
 </article>
 
 <style>
-  .project-card { display: grid; grid-template-columns: minmax(230px, .72fr) minmax(0, 1.28fr); gap: clamp(2rem, 6vw, 7.5rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--line); }
+  .project-card { padding: 4.5rem 0; border-top: 1px solid var(--line); }
+  .project-card.has-cover { display: grid; grid-template-columns: minmax(230px, .72fr) minmax(0, 1.28fr); gap: clamp(2rem, 6vw, 7.5rem); align-items: center; }
   .project-copy { max-width: 31rem; }
   .eyebrow { color: var(--accent); font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 1.1rem; }
   h3 { font-size: clamp(2rem, 3.4vw, 3.75rem); line-height: .98; letter-spacing: -.055em; margin: 0; }
@@ -38,7 +41,8 @@ const projectUrl = `${base}projects/${project.slug}`;
   .project-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform .45s ease; }
   .project-image:hover img { transform: scale(1.015); }
   @media (max-width: 760px) {
-    .project-card { grid-template-columns: 1fr; gap: 2rem; padding: 3.25rem 0; }
+    .project-card { padding: 3.25rem 0; }
+    .project-card.has-cover { grid-template-columns: 1fr; gap: 2rem; }
     .project-image { order: -1; aspect-ratio: 1 / .88; }
     .project-image img { object-fit: cover; }
   }

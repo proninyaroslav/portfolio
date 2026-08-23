@@ -1,6 +1,6 @@
 export const site = {
   name: 'Yaroslav Pronin',
-  description: 'Mobile applications and related backend systems. Commercial and open-source development.',
+  description: 'Mobile and web applications with related backend systems. Commercial and open-source development.',
   links: {
     github: 'https://github.com/your-github-username',
     email: 'mailto:hello@example.com',

@@ -28,7 +28,7 @@ The generated static site is in `dist/`.
 ## Content to replace
 
 - `src/data/site.ts` — GitHub, email and Telegram URLs; update the placeholder GitHub account before publishing.
-- `src/data/projects.ts` — project metadata, links, tags and images. Add another object to the `projects` array to create another `/projects/<slug>` page.
+- `src/data/projects.ts` — project metadata, links, tags and images. Only `slug` and `title` are required; add another object to the `projects` array to create another `/projects/<slug>` page.
 - `public/projects/` — project images. Keep image paths in `src/data/projects.ts` aligned with the files.
 - `astro.config.mjs` — production site URL (or pass it through `SITE_URL`).
 
