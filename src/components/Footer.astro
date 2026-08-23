@@ -22,7 +22,13 @@ const copy = getCopy(locale);
       <a href={site.links.telegram} target="_blank" rel="noreferrer"
         >Telegram <span>↗</span></a
       >
-      <a href={site.links.email}>Email <span>↗</span></a>
+      <div class="email-contact">
+        <button class="email-trigger" type="button" data-email-trigger>
+          Email <span>↗</span>
+        </button>
+        <span class="email-address" data-email-address hidden></span>
+        <button class="copy-email" type="button" data-copy-email data-copied-label={copy.footer.copied} hidden>{copy.footer.copy}</button>
+      </div>
     </div>
   </div>
   <div class="shell footer-bottom">
@@ -31,6 +37,35 @@ const copy = getCopy(locale);
     >
   </div>
 </footer>
+
+<script>
+  const emailTrigger = document.querySelector<HTMLButtonElement>("[data-email-trigger]");
+  const emailAddress = document.querySelector<HTMLSpanElement>("[data-email-address]");
+  const copyEmail = document.querySelector<HTMLButtonElement>("[data-copy-email]");
+
+  const user = "proninyaroslav";
+  const domain = "gmail";
+  const tld = "com";
+
+  emailTrigger?.addEventListener("click", () => {
+    if (!emailAddress || !copyEmail) return;
+
+    emailAddress.textContent = `${user}@${domain}.${tld}`;
+    emailAddress.hidden = false;
+    copyEmail.hidden = false;
+  });
+
+  copyEmail?.addEventListener("click", async () => {
+    if (!emailAddress?.textContent || !navigator.clipboard) return;
+
+    try {
+      await navigator.clipboard.writeText(emailAddress.textContent);
+      copyEmail.textContent = copyEmail.dataset.copiedLabel ?? copyEmail.textContent;
+    } catch {
+      // The address remains visible for manual copying if clipboard permission is denied.
+    }
+  });
+</script>
 
 <style>
   .footer {
@@ -64,7 +99,9 @@ const copy = getCopy(locale);
     gap: 0.9rem;
     min-width: 11rem;
   }
-  .footer-links a {
+  .footer-links a,
+  .email-trigger,
+  .copy-email {
     display: flex;
     justify-content: space-between;
     gap: 2rem;
@@ -72,8 +109,30 @@ const copy = getCopy(locale);
     border-bottom: 1px solid var(--footer-line);
     color: var(--footer-text);
   }
-  .footer-links a:hover {
+  .footer-links a:hover,
+  .email-trigger:hover,
+  .copy-email:hover {
     color: var(--footer-link-hover);
+  }
+  .email-contact {
+    border-bottom: 1px solid var(--footer-line);
+    padding-bottom: 0.55rem;
+  }
+  .email-trigger,
+  .copy-email {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
+    width: 100%;
+  }
+  .email-address {
+    display: block;
+    margin-top: 0.65rem;
+  }
+  .copy-email {
+    margin-top: 0.65rem;
   }
   .footer-bottom {
     border-top: 1px solid var(--footer-line);

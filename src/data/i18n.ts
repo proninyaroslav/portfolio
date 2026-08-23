@@ -22,7 +22,7 @@ export const copy = {
       view: "View project", back: "← All projects", overview: "Overview", role: "Role", platforms: "Platforms", stack: "Stack", features: "Key features", links: "Links",
       preview: (title: string) => `${title} project preview`, screen: (title: string, index: number) => `${title} application screen ${index}`,
     },
-    footer: { contact: "Contact", heading: "Let’s make something", headingAccent: "useful.", builtWith: "Built with Astro" },
+    footer: { contact: "Contact", heading: "Let’s make something", headingAccent: "useful.", builtWith: "Built with Astro", copy: "Copy", copied: "Copied" },
   },
   ru: {
     name: "Ярослав Пронин",
@@ -39,7 +39,7 @@ export const copy = {
       view: "Открыть проект", back: "← Все проекты", overview: "Обзор", role: "Роль", platforms: "Платформы", stack: "Стек", features: "Ключевые возможности", links: "Ссылки",
       preview: (title: string) => `Превью проекта ${title}`, screen: (title: string, index: number) => `Экран приложения ${title}, ${index}`,
     },
-    footer: { contact: "Контакты", heading: "Давайте создадим", headingAccent: "что-то полезное.", builtWith: "Создано с Astro" },
+    footer: { contact: "Контакты", heading: "Давайте создадим", headingAccent: "что-то полезное.", builtWith: "Создано с Astro", copy: "Копировать", copied: "Скопировано" },
   },
 } as const;
 
