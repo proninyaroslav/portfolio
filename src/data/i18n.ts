@@ -28,18 +28,18 @@ export const copy = {
     name: "Ярослав Пронин",
     navigation: { projects: "Проекты", about: "Обо мне", github: "GitHub", contact: "Контакты" },
     home: {
-      heroLead: "Разработчик ПО", heroAccent: "для полезных продуктов.",
+      heroLead: "Разработка мобильных", heroAccent: "и веб-приложений.",
       technologies: "Flutter · Android · iOS · Web · Backend",
-      description: "Мобильные и веб-приложения с сопутствующими backend-системами.", development: "Коммерческая разработка и open-source проекты.",
-      selectedWork: "Избранные проекты", about: "Обо мне", aboutTitle: "Создаю полезные продукты для mobile, web и backend.",
-      aboutText: "Разработчик программного обеспечения для мобильных и веб-приложений. Опыт включает Flutter-приложения для Android и iOS, нативную Android-разработку, React-фронтенды, Node.js-бэкенды, карты, платежи, realtime-коммуникацию, Firebase и интеграции со сторонними сервисами.",
+      description: "Мобильная, веб- и серверная разработка.", development: "Коммерческие и open-source проекты.",
+      selectedWork: "Избранные проекты", about: "Обо мне", aboutTitle: "Разрабатываю продукт целиком — от приложения до серверной части.",
+      aboutText: "Занимаюсь разработкой мобильных и веб-приложений: Flutter для Android и iOS, нативный Android, React-фронтенд и Node.js-бэкенд. Работаю с картами, платежами, realtime-коммуникацией, Firebase и интеграциями со сторонними сервисами.",
       areas: [["Mobile", "Flutter / Android / iOS"], ["Web", "React / TypeScript"], ["Backend", "Node.js / REST / WebSocket / Firebase"], ["Публикация", "Google Play / App Store / RuStore / Web"]],
     },
     project: {
       view: "Открыть проект", back: "← Все проекты", overview: "Обзор", role: "Роль", platforms: "Платформы", stack: "Стек", features: "Ключевые возможности", links: "Ссылки",
       preview: (title: string) => `Превью проекта ${title}`, screen: (title: string, index: number) => `Экран приложения ${title}, ${index}`,
     },
-    footer: { contact: "Контакты", heading: "Давайте создадим", headingAccent: "что-то полезное.", builtWith: "Создано с Astro", copy: "Копировать", copied: "Скопировано" },
+    footer: { contact: "Контакты", heading: "Давайте обсудим", headingAccent: "ваш проект.", builtWith: "Создано с Astro", copy: "Копировать", copied: "Скопировано" },
   },
 } as const;
 

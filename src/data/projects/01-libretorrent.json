@@ -12,9 +12,20 @@
   ],
   "category": "Open Source",
   "role": "Original author / Android developer",
-  "platforms": ["Android"],
-  "stack": ["Kotlin", "Android SDK", "BitTorrent stack"],
-  "tags": ["Android", "Kotlin", "Open Source", "BitTorrent"],
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android SDK",
+    "BitTorrent stack"
+  ],
+  "tags": [
+    "Android",
+    "Kotlin",
+    "Open Source",
+    "BitTorrent"
+  ],
   "keyFeatures": [
     "Torrent and magnet downloads",
     "File selection",
@@ -36,12 +47,20 @@
   ],
   "locales": {
     "ru": {
-      "subtitle": "Открытый торрент-клиент для Android",
-      "description": "Полнофункциональный BitTorrent-клиент для Android с фокусом на приватность, гибкость и нативную интеграцию с платформой.",
-      "overview": "Полнофункциональный BitTorrent-клиент для Android с фокусом на приватность, гибкость и нативную интеграцию с платформой.",
-      "category": "Открытый код",
+      "subtitle": "Торрент-клиент с открытым исходным кодом для Android",
+      "description": "Полнофункциональный BitTorrent-клиент для Android с акцентом на приватность, гибкость настройки и интеграцию с системой.",
+      "overview": "Полнофункциональный BitTorrent-клиент для Android с акцентом на приватность, гибкость настройки и интеграцию с системой.",
+      "category": "Open source",
       "role": "Автор / Android-разработчик",
-      "keyFeatures": ["Загрузки торрент-файлов и magnet-ссылок", "Выбор файлов", "RSS", "Статистика торрентов", "Информация о пирах и трекерах", "Фильтрация и сортировка", "Светлая и тёмная темы"]
+      "keyFeatures": [
+        "Загрузки торрент-файлов и magnet-ссылок",
+        "Выбор файлов",
+        "RSS",
+        "Статистика торрентов",
+        "Информация о пирах и трекерах",
+        "Фильтрация и сортировка",
+        "Светлая и тёмная темы"
+      ]
     }
   },
   "featured": true
