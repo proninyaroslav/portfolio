@@ -5,10 +5,15 @@
   "subtitle": "Open-source torrent client for Android",
   "description": "A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.",
   "overview": "A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.",
-  "cover": "projects/libretorrent/libretorrent-light.png",
+  "cover": "projects/libretorrent/2.webp",
   "images": [
-    "projects/libretorrent/libretorrent-light.png",
-    "projects/libretorrent/libretorrent-dark.png"
+    "projects/libretorrent/1.webp",
+    "projects/libretorrent/2.webp",
+    "projects/libretorrent/3.webp",
+    "projects/libretorrent/4.webp",
+    "projects/libretorrent/5.webp",
+    "projects/libretorrent/6.webp",
+    "projects/libretorrent/7.webp"
   ],
   "category": "Open Source",
   "role": "Original author / Android developer",
