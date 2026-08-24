@@ -17,7 +17,9 @@ export const copy = {
       selectedWork: "Selected work", about: "About", aboutTitle: "Building useful products across mobile, web and backend.",
       aboutText: "Software developer focused on mobile and web applications. Experience includes Flutter apps for Android and iOS, native Android development, React frontends, Node.js backends, maps, payments, realtime communication, Firebase and third-party integrations.",
       areas: [["Mobile", "Flutter / Android / iOS"], ["Web", "React / TypeScript"], ["Backend", "Node.js / REST / WebSocket / Firebase"], ["Release", "Google Play / App Store / RuStore / Web"]],
+      allProjects: "All projects",
     },
+    projects: { eyebrow: "Projects", title: "Selected work and other projects.", list: "All projects", description: "A selection of mobile, web and backend work." },
     project: {
       view: "View project", back: "← All projects", overview: "Overview", role: "Role", platforms: "Platforms", stack: "Stack", features: "Key features", links: "Links",
       preview: (title: string) => `${title} project preview`, screen: (title: string, index: number) => `${title} application screen ${index}`,
@@ -34,7 +36,9 @@ export const copy = {
       selectedWork: "Избранные проекты", about: "Обо мне", aboutTitle: "Разрабатываю продукт целиком — от приложения до серверной части.",
       aboutText: "Занимаюсь разработкой мобильных и веб-приложений: Flutter для Android и iOS, нативный Android, React-фронтенд и Node.js-бэкенд. Работаю с картами, платежами, realtime-коммуникацией, Firebase и интеграциями со сторонними сервисами.",
       areas: [["Mobile", "Flutter / Android / iOS"], ["Web", "React / TypeScript"], ["Backend", "Node.js / REST / WebSocket / Firebase"], ["Публикация", "Google Play / App Store / RuStore / Web"]],
+      allProjects: "Все проекты",
     },
+    projects: { eyebrow: "Проекты", title: "Избранные и другие работы.", list: "Все проекты", description: "Мобильные, веб- и серверные проекты." },
     project: {
       view: "Открыть проект", back: "← Все проекты", overview: "Обзор", role: "Роль", platforms: "Платформы", stack: "Стек", features: "Ключевые возможности", links: "Ссылки",
       preview: (title: string) => `Превью проекта ${title}`, screen: (title: string, index: number) => `Экран приложения ${title}, ${index}`,

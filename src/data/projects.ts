@@ -41,8 +41,21 @@ export const projects = Object.entries(projectFiles)
   .sort(([firstPath, firstProject], [secondPath, secondProject]) => {
     const firstOrder = firstProject.order ?? Number.POSITIVE_INFINITY;
     const secondOrder = secondProject.order ?? Number.POSITIVE_INFINITY;
+    const firstYear = Number.parseInt(firstProject.year ?? "", 10);
+    const secondYear = Number.parseInt(secondProject.year ?? "", 10);
+    const normalizedFirstYear = Number.isFinite(firstYear)
+      ? firstYear
+      : Number.NEGATIVE_INFINITY;
+    const normalizedSecondYear = Number.isFinite(secondYear)
+      ? secondYear
+      : Number.NEGATIVE_INFINITY;
 
-    return firstOrder - secondOrder || firstPath.localeCompare(secondPath);
+    return (
+      firstOrder - secondOrder ||
+      normalizedSecondYear - normalizedFirstYear ||
+      firstProject.title.localeCompare(secondProject.title) ||
+      firstPath.localeCompare(secondPath)
+    );
   })
   .map(([filePath, project]) => {
     if (!project.slug || !project.title) {

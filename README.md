@@ -35,7 +35,7 @@ The generated static site is in `dist/`.
 ## Content to replace
 
 - `src/data/site.ts` — GitHub, email and Telegram URLs; update the placeholder GitHub account before publishing.
-- `src/data/projects/` — one JSON file per project. Only `slug` and `title` are required; add a file such as `my-project.json` to create `/projects/my-project` at build time. Use the optional numeric `order` field to control the list order manually; projects without it appear after ordered projects and are sorted by filename.
+- `src/data/projects/` — one JSON file per project. Only `slug` and `title` are required; add a file such as `my-project.json` to create `/projects/my-project` at build time. Use the optional numeric `order` field to control the list order manually; projects without it appear after ordered projects. Ties use `year` (newest first), then title and filename for deterministic output.
 - `src/data/projects.ts` — the shared TypeScript contract and build-time loader. It fails the build for missing required fields or duplicate slugs.
 - `public/projects/` — project images. Keep image paths in the matching JSON file aligned with the files.
 - `astro.config.mjs` — production site URL (or pass it through `SITE_URL`).
