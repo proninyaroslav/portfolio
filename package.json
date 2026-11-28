@@ -10,9 +10,9 @@
     "check": "astro check"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.4",
-    "@astrojs/sitemap": "^3.2.1",
-    "astro": "^5.5.5",
-    "typescript": "^5.7.3"
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^5.18.2",
+    "typescript": "^5.9.3"
   }
 }
