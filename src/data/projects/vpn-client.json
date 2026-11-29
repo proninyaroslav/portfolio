@@ -1,22 +1,20 @@
 {
   "slug": "vpn-client",
-  "title": "NPV Client",
-  "subtitle": "A mobile client for managing VPN connections.",
-  "description": "A mobile client for managing VPN connections.",
-  "overview": "NPV Client presents connection controls and settings in a mobile interface. The showcased screens include connection status and configuration options.",
+  "title": "VPNClient",
+  "subtitle": "Android VPN connection controls and settings.",
+  "description": "Android VPN connection controls and settings.",
+  "overview": "The client shows VPN connection status and traffic in an Android notification. Its settings screen includes automatic connection and DNS options.",
   "cover": "projects/vpn-client/1.webp",
-  "images": [
-    "projects/vpn-client/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильный клиент для управления VPN-подключением.",
-      "description": "Мобильный клиент для управления VPN-подключением.",
-      "overview": "NPV Client предоставляет мобильный интерфейс для управления подключением и его настройками. На представленных экранах показаны состояние соединения и параметры конфигурации.",
+      "subtitle": "Управление VPN-подключением и его настройками на Android.",
+      "description": "Управление VPN-подключением и его настройками на Android.",
+      "overview": "VPN-клиент показывает состояние подключения и трафик в уведомлении Android. На экране настроек доступны автоподключение и выбор DNS.",
       "category": "Сетевые приложения",
       "keyFeatures": [
-        "Управление подключением",
-        "Настройки соединения"
+        "Управление VPN-подключением",
+        "Уведомление о подключении и трафике",
+        "Автоподключение и настройки DNS"
       ]
     }
   },
@@ -26,7 +24,11 @@
     "Networking"
   ],
   "keyFeatures": [
-    "Connection controls",
-    "Connection settings"
+    "VPN connection controls",
+    "Connection status and traffic notification",
+    "Automatic connection and DNS settings"
+  ],
+  "platforms": [
+    "Android"
   ]
 }

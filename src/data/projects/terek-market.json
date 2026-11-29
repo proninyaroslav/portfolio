@@ -3,20 +3,16 @@
   "title": "Терек Маркет",
   "subtitle": "A mobile client for the Terek Market service.",
   "description": "A mobile client for the Terek Market service.",
-  "overview": "A Flutter WebView app that brings the Terek Market catalogue and web service to mobile, with a loading screen and push notification integration.",
+  "overview": "The Flutter app gives customers access to the Terek Market grocery catalogue through a WebView and supports push notifications.",
   "cover": "projects/terek-market/1.webp",
-  "images": [
-    "projects/terek-market/1.webp"
-  ],
   "locales": {
     "ru": {
       "subtitle": "Мобильный клиент сервиса «Терек Маркет».",
       "description": "Мобильный клиент сервиса «Терек Маркет».",
-      "overview": "Flutter-приложение открывает каталог и веб-сервис «Терек Маркет» на мобильном устройстве; предусмотрены экран загрузки и интеграция push-уведомлений.",
+      "overview": "Приложение на Flutter открывает каталог продуктов «Терек Маркет» во встроенном браузере и поддерживает push-уведомления.",
       "category": "Покупки",
       "keyFeatures": [
-        "Мобильный каталог",
-        "Встроенный веб-сервис",
+        "Каталог продуктов",
         "Push-уведомления"
       ]
     }
@@ -25,15 +21,18 @@
   "stack": [
     "Flutter",
     "WebView",
-    "Firebase"
+    "Firebase Cloud Messaging"
   ],
   "tags": [
     "Shopping",
     "WebView"
   ],
   "keyFeatures": [
-    "Mobile catalogue",
-    "Embedded web service",
+    "Grocery catalogue",
     "Push notifications"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

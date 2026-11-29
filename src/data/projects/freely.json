@@ -3,22 +3,20 @@
   "title": "Freely",
   "subtitle": "A dating app built around profiles and conversations.",
   "description": "A dating app built around profiles and conversations.",
-  "overview": "Freely lets people discover profiles, manage their own information and communicate in chat. The Android app combines the discovery feed, profile screens and messaging in one experience.",
+  "overview": "In Freely for Android, users browse dating profiles, edit their own profile and chat. Messaging includes photos, unread indicators and push notifications.",
   "cover": "projects/freely/1.webp",
-  "images": [
-    "projects/freely/1.webp"
-  ],
   "locales": {
     "ru": {
       "subtitle": "Приложение знакомств с анкетами и перепиской.",
       "description": "Приложение знакомств с анкетами и перепиской.",
-      "overview": "Freely помогает знакомиться: пользователи просматривают анкеты, заполняют свой профиль и общаются в чате. В Android-приложении объединены лента знакомств, профили и переписка.",
+      "overview": "В Android-приложении Freely пользователи просматривают анкеты, редактируют свой профиль и общаются в чате. В переписке можно отправлять фотографии, видеть непрочитанные сообщения и получать push-уведомления.",
       "category": "Общение",
       "keyFeatures": [
-        "Просмотр анкет",
-        "Управление профилем",
-        "Чат и переписка"
-      ]
+        "Просмотр анкет и редактирование своего профиля",
+        "Чат с отправкой фотографий",
+        "Индикаторы непрочитанных сообщений и push-уведомления"
+      ],
+      "role": "Разработка чата и уведомлений на Android"
     }
   },
   "category": "Social",
@@ -36,8 +34,9 @@
     "Android"
   ],
   "keyFeatures": [
-    "Profile discovery",
-    "Profile management",
-    "Chat and messaging"
-  ]
+    "Profile discovery and editing",
+    "Chat with photo messages",
+    "Unread indicators and push notifications"
+  ],
+  "role": "Android development for chat and notifications"
 }

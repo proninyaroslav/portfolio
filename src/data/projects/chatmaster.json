@@ -1,37 +1,45 @@
 {
   "slug": "chatmaster",
   "title": "Chatmaster",
-  "subtitle": "A mobile service for professionals and their clients.",
-  "description": "A mobile service for professionals and their clients.",
-  "overview": "Chatmaster connects service professionals and clients through profiles, requests and conversations. Its mobile interface brings communication and service information together.",
+  "subtitle": "Service booking and messaging for professionals and clients.",
+  "description": "Service booking and messaging for professionals and clients.",
+  "overview": "Clients can find service professionals, view their profiles and send booking requests. Chat connects clients and professionals so they can discuss the service.",
   "cover": "projects/chatmaster/1.webp",
   "images": [
-    "projects/chatmaster/1.webp",
     "projects/chatmaster/2.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильный сервис для мастеров и клиентов.",
-      "description": "Мобильный сервис для мастеров и клиентов.",
-      "overview": "Chatmaster объединяет мастеров и клиентов через профили, заявки и переписку. Мобильный интерфейс собирает общение и информацию об услугах в одном приложении.",
+      "subtitle": "Запись на услуги и переписка между клиентами и мастерами.",
+      "description": "Запись на услуги и переписка между клиентами и мастерами.",
+      "overview": "Клиенты могут искать мастеров, просматривать их профили и отправлять заявки на запись. Детали услуги клиент и мастер могут обсудить в чате.",
       "category": "Услуги",
       "keyFeatures": [
-        "Профили мастеров и клиентов",
-        "Заявки и переписка"
-      ]
+        "Поиск и профили мастеров",
+        "Заявки на запись",
+        "Чат между клиентом и мастером"
+      ],
+      "role": "Разработка профилей и чата на Flutter"
     }
   },
   "category": "Services",
   "stack": [
     "Flutter",
-    "BLoC"
+    "BLoC",
+    "Firebase Cloud Messaging"
   ],
   "tags": [
     "Messaging",
     "Services"
   ],
   "keyFeatures": [
-    "Professional and client profiles",
-    "Requests and conversations"
-  ]
+    "Professional search and profiles",
+    "Booking requests",
+    "Client and professional messaging"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "role": "Flutter development for profiles and messaging"
 }

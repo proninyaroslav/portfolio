@@ -3,19 +3,16 @@
   "title": "Sot Auto",
   "subtitle": "A mobile WebView client for Sot Auto.",
   "description": "A mobile WebView client for Sot Auto.",
-  "overview": "A Flutter mobile client for the Sot Auto web service, combining an embedded browser with loading states and push notification integration.",
+  "overview": "The Flutter app opens the Sot Auto car-parts catalogue in a WebView and handles push notifications.",
   "cover": "projects/sot-auto/1.webp",
-  "images": [
-    "projects/sot-auto/1.webp"
-  ],
   "locales": {
     "ru": {
       "subtitle": "Мобильный WebView-клиент Sot Auto.",
       "description": "Мобильный WebView-клиент Sot Auto.",
-      "overview": "Мобильный Flutter-клиент сервиса Sot Auto объединяет встроенный браузер, состояния загрузки и интеграцию push-уведомлений.",
+      "overview": "Приложение на Flutter открывает каталог автозапчастей Sot Auto во встроенном браузере и поддерживает push-уведомления.",
       "category": "Мобильное приложение",
       "keyFeatures": [
-        "Встроенный веб-сервис",
+        "Каталог автозапчастей",
         "Push-уведомления"
       ]
     }
@@ -24,14 +21,18 @@
   "stack": [
     "Flutter",
     "WebView",
-    "Firebase"
+    "Firebase Cloud Messaging"
   ],
   "tags": [
     "Flutter",
     "WebView"
   ],
   "keyFeatures": [
-    "Embedded web service",
+    "Car-parts catalogue",
     "Push notifications"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

@@ -1,21 +1,18 @@
 {
   "slug": "at-work",
   "title": "At-Work",
-  "subtitle": "A mobile WebView client for At-Work.",
-  "description": "A mobile WebView client for At-Work.",
-  "overview": "A Flutter mobile client that opens the At-Work web service in an embedded browser and integrates push notifications.",
+  "subtitle": "Mobile access to the At-Work platform.",
+  "description": "Mobile access to the At-Work platform.",
+  "overview": "The app opens the At-Work contractor portal in a WebView and uses Firebase Cloud Messaging for push notifications.",
   "cover": "projects/at-work/1.webp",
-  "images": [
-    "projects/at-work/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильный WebView-клиент At-Work.",
-      "description": "Мобильный WebView-клиент At-Work.",
-      "overview": "Мобильный клиент на Flutter открывает веб-сервис At-Work во встроенном браузере и поддерживает интеграцию push-уведомлений.",
+      "subtitle": "Платформа At-Work в мобильном приложении.",
+      "description": "Платформа At-Work в мобильном приложении.",
+      "overview": "Приложение открывает кабинет исполнителя At-Work во встроенном браузере и получает push-уведомления через Firebase Cloud Messaging.",
       "category": "Мобильное приложение",
       "keyFeatures": [
-        "Встроенный веб-сервис",
+        "Кабинет исполнителя",
         "Push-уведомления"
       ]
     }
@@ -24,14 +21,18 @@
   "stack": [
     "Flutter",
     "WebView",
-    "Firebase"
+    "Firebase Cloud Messaging"
   ],
   "tags": [
     "Flutter",
     "WebView"
   ],
   "keyFeatures": [
-    "Embedded web service",
+    "Contractor portal",
     "Push notifications"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

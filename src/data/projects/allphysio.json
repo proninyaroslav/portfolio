@@ -5,9 +5,6 @@
   "description": "Physiotherapy and training with Health Connect integration.",
   "overview": "An Android app for the Allphysio service, featuring training content and integration with Google Health Connect for health data, including pulse information.",
   "cover": "projects/allphysio/1.webp",
-  "images": [
-    "projects/allphysio/1.webp"
-  ],
   "locales": {
     "ru": {
       "subtitle": "Физиотерапия и тренировки с интеграцией Health Connect.",
@@ -18,7 +15,8 @@
         "Тренировочный контент",
         "Интеграция с Health Connect",
         "Данные о пульсе"
-      ]
+      ],
+      "role": "Поддержка Android-приложения и интеграция с устройствами"
     }
   },
   "category": "Health",
@@ -26,8 +24,9 @@
     "Android"
   ],
   "stack": [
+    "Kotlin",
     "Android SDK",
-    "Google Health Connect"
+    "Health Connect"
   ],
   "tags": [
     "Health",
@@ -38,5 +37,6 @@
     "Training content",
     "Health Connect integration",
     "Heart-rate data"
-  ]
+  ],
+  "role": "Android maintenance and device integration"
 }

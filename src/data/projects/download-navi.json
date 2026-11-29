@@ -3,10 +3,9 @@
   "title": "Download Navi",
   "subtitle": "An open-source Android download manager.",
   "description": "An open-source Android download manager.",
-  "overview": "Download Navi supports background and parallel downloads, pause and resume, multipart transfers, speed limits and network controls. It also offers a built-in browser and automatic archive extraction.",
+  "overview": "Download Navi can pause and resume downloads, fetch files in parallel or in parts, and limit transfer speed or restrict network use. It includes a browser and can unpack archives on Android 8.0 and later.",
   "cover": "projects/download-navi/1.webp",
   "images": [
-    "projects/download-navi/1.webp",
     "projects/download-navi/2.webp",
     "projects/download-navi/3.webp",
     "projects/download-navi/4.webp"
@@ -15,27 +14,36 @@
     "ru": {
       "subtitle": "Менеджер загрузок для Android с открытым исходным кодом.",
       "description": "Менеджер загрузок для Android с открытым исходным кодом.",
-      "overview": "Download Navi поддерживает фоновые и параллельные загрузки, паузу и возобновление, загрузку по частям, ограничение скорости и настройки сети. Есть встроенный браузер и автоматическая распаковка архивов.",
-      "category": "Open source",
+      "overview": "Download Navi приостанавливает и возобновляет загрузки, скачивает файлы параллельно или по частям, ограничивает скорость и управляет доступом к сети. Есть встроенный браузер и автоматическая распаковка архивов на Android 8.0 и новее.",
+      "category": "Открытый исходный код",
       "keyFeatures": [
         "Пауза и возобновление загрузок",
         "Параллельные загрузки и загрузка по частям",
         "Ограничение скорости и настройки сети",
-        "Встроенный браузер и распаковка архивов"
-      ]
+        "Встроенный браузер",
+        "Автоматическая распаковка архивов на Android 8.0+"
+      ],
+      "role": "Android-разработчик"
     }
   },
   "links": [
     {
       "label": "GitHub",
-      "href": "https://github.com/proninyaroslav/download-navi"
+      "href": "https://github.com/TachibanaGeneralLaboratories/download-navi"
+    },
+    {
+      "label": "F-Droid",
+      "href": "https://f-droid.org/packages/com.tachibana.downloader/"
     }
   ],
   "category": "Open Source",
   "platforms": [
-    "Android"
+    "Android",
+    "Android TV",
+    "ChromeOS"
   ],
   "stack": [
+    "Java",
     "Android SDK"
   ],
   "tags": [
@@ -47,6 +55,8 @@
     "Pause and resume downloads",
     "Parallel and multipart downloads",
     "Speed and network controls",
-    "Built-in browser and archive extraction"
-  ]
+    "Built-in browser",
+    "Automatic archive extraction on Android 8.0+"
+  ],
+  "role": "Android developer"
 }

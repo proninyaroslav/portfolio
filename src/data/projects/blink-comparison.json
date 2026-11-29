@@ -6,7 +6,6 @@
   "overview": "Blink Comparison helps users spot changes in a seal or pattern by alternating between a stored reference image and a new photo. It assists with positioning the camera and can encrypt reference images on the device.",
   "cover": "projects/blink-comparison/1.webp",
   "images": [
-    "projects/blink-comparison/1.webp",
     "projects/blink-comparison/2.webp",
     "projects/blink-comparison/3.webp",
     "projects/blink-comparison/4.webp"
@@ -16,18 +15,23 @@
       "subtitle": "Сравнение защитных пломб быстрым переключением фотографий.",
       "description": "Сравнение защитных пломб быстрым переключением фотографий.",
       "overview": "Blink Comparison помогает заметить изменения пломбы или рисунка, быстро чередуя эталонное и новое изображения. Приложение помогает расположить камеру и поддерживает шифрование эталонных фотографий на устройстве.",
-      "category": "Open source",
+      "category": "Открытый исходный код",
       "keyFeatures": [
         "Сравнение эталонного и нового изображений",
         "Помощь с положением камеры",
         "Шифрование эталонных изображений по желанию"
-      ]
+      ],
+      "role": "Автор и разработчик"
     }
   },
   "links": [
     {
       "label": "GitHub",
       "href": "https://github.com/proninyaroslav/blink-comparison"
+    },
+    {
+      "label": "F-Droid",
+      "href": "https://f-droid.org/packages/org.proninyaroslav.blink_comparison/"
     }
   ],
   "category": "Open Source",
@@ -46,5 +50,6 @@
     "Reference and current image comparison",
     "Camera positioning assistance",
     "Optional reference image encryption"
-  ]
+  ],
+  "role": "Original author and developer"
 }

@@ -1,24 +1,22 @@
 {
   "slug": "1muslim",
   "title": "1Muslim",
-  "subtitle": "Prayer times and religious content for Muslim users.",
-  "description": "Prayer times and religious content for Muslim users.",
-  "overview": "An Android app that shows prayer schedules for selected cities. Schedules can come from a bundled or updated database or be calculated on the device; the screens also present religious content.",
+  "subtitle": "Prayer times and Quran reading for Android.",
+  "description": "Prayer times and Quran reading for Android.",
+  "overview": "1Muslim shows prayer times for a selected city. It can use a local timetable or calculate times on the device. The app also includes a Quran reader.",
   "cover": "projects/1muslim/1.webp",
-  "images": [
-    "projects/1muslim/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Расписание молитв и религиозный контент для мусульман.",
-      "description": "Расписание молитв и религиозный контент для мусульман.",
-      "overview": "Android-приложение показывает время молитв для выбранных городов. Расписание берётся из встроенной или обновляемой базы либо рассчитывается на устройстве; в интерфейсе также представлен религиозный контент.",
+      "subtitle": "Расписание молитв и чтение Корана на Android.",
+      "description": "Расписание молитв и чтение Корана на Android.",
+      "overview": "1Muslim показывает время молитв для выбранного города. Приложение использует локальное расписание или рассчитывает время на устройстве. В нём также можно читать Коран.",
       "category": "Мобильное приложение",
       "keyFeatures": [
-        "Расписание молитв для выбранных городов",
-        "Расчёт расписания на устройстве",
-        "Религиозный контент"
-      ]
+        "Расписание молитв по городам",
+        "Расчёт времени молитв на устройстве",
+        "Чтение Корана"
+      ],
+      "role": "Поддержка Android-приложения и доработка расписания молитв"
     }
   },
   "category": "Mobile app",
@@ -35,8 +33,9 @@
     "Prayer times"
   ],
   "keyFeatures": [
-    "Prayer times for selected cities",
-    "On-device schedule calculation",
-    "Religious content"
-  ]
+    "Prayer times by city",
+    "On-device prayer time calculation",
+    "Quran reader"
+  ],
+  "role": "Android maintenance and prayer schedule improvements"
 }

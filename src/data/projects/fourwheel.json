@@ -1,38 +1,43 @@
 {
   "slug": "fourwheel",
   "title": "Fourwheel",
-  "subtitle": "Mobile and web tools for a driving school.",
-  "description": "Mobile and web tools for a driving school.",
-  "overview": "A driving school system with a mobile app and an administration interface. The showcased work includes handling enquiries and bringing the workflow into the web interface.",
+  "subtitle": "Mobile app and CRM for a driving school.",
+  "description": "Mobile app and CRM for a driving school.",
+  "overview": "Fourwheel combines a mobile app for learners with a web admin panel for staff. The CRM work covered handling incoming enquiries, assigning them to staff and tracking follow-up in the admin panel.",
   "cover": "projects/fourwheel/1.webp",
-  "images": [
-    "projects/fourwheel/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильные и веб-инструменты для автошколы.",
-      "description": "Мобильные и веб-инструменты для автошколы.",
-      "overview": "Система автошколы включает мобильное приложение и административный интерфейс. В представленной работе показана обработка обращений и перенос этого сценария в веб-интерфейс.",
+      "subtitle": "Мобильное приложение и CRM для автошколы.",
+      "description": "Мобильное приложение и CRM для автошколы.",
+      "overview": "Fourwheel объединяет мобильное приложение для учеников и веб-панель для сотрудников автошколы. В рамках работы над CRM в веб-панели реализованы приём заявок, назначение ответственных и отслеживание работы с заявками.",
       "category": "Образование",
       "keyFeatures": [
-        "Мобильное приложение автошколы",
-        "Работа с обращениями",
-        "Веб-интерфейс администрирования"
-      ]
+        "Приложение для учеников",
+        "Список заявок и назначение ответственных",
+        "Веб-панель администрирования"
+      ],
+      "role": "Разработка CRM для веб-панели администрирования"
     }
   },
   "category": "Education",
   "stack": [
     "Flutter",
-    "Firebase"
+    "Firebase",
+    "BLoC"
   ],
   "tags": [
     "Driving school",
     "CRM"
   ],
   "keyFeatures": [
-    "Driving school mobile app",
-    "Enquiry handling",
-    "Web administration interface"
-  ]
+    "Learner app",
+    "Enquiry list and assignment",
+    "Web admin panel"
+  ],
+  "platforms": [
+    "Android",
+    "iOS",
+    "Web"
+  ],
+  "role": "CRM development for the web admin panel"
 }

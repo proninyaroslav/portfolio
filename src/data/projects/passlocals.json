@@ -3,10 +3,9 @@
   "title": "PassLocals",
   "subtitle": "Encrypted notes and access rights on NFC cards.",
   "description": "Encrypted notes and access rights on NFC cards.",
-  "overview": "PassLocals explores storing encrypted notes and access information on NFC cards. The card acts as the source of data shared between devices with different access roles; the project also includes card provisioning and DESFire work.",
+  "overview": "PassLocals is a prototype for keeping encrypted notes and access permissions on NFC cards. Devices use the card to read or update data according to their assigned role. The project includes a separate card provisioning tool and DESFire experiments.",
   "cover": "projects/passlocals/1.webp",
   "images": [
-    "projects/passlocals/1.webp",
     "projects/passlocals/2.webp",
     "projects/passlocals/3.webp"
   ],
@@ -14,7 +13,7 @@
     "ru": {
       "subtitle": "Зашифрованные заметки и права доступа на NFC-картах.",
       "description": "Зашифрованные заметки и права доступа на NFC-картах.",
-      "overview": "PassLocals исследует хранение зашифрованных заметок и информации о доступе на NFC-картах. Карта служит источником данных для устройств с разными ролями; проект также включает подготовку карт и работу с DESFire.",
+      "overview": "PassLocals — прототип для хранения зашифрованных заметок и прав доступа на NFC-картах. Устройства считывают или обновляют данные на карте в соответствии со своей ролью. В проект также входят отдельная утилита подготовки карт и эксперименты с DESFire.",
       "category": "Безопасность",
       "keyFeatures": [
         "Зашифрованные заметки на NFC-картах",
@@ -36,5 +35,9 @@
     "Encrypted notes on NFC cards",
     "Device access roles",
     "Card provisioning"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

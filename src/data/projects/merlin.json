@@ -1,34 +1,41 @@
 {
   "slug": "merlin",
   "title": "MERLIN",
-  "subtitle": "A mobile feed with scanning functionality.",
-  "description": "A mobile feed with scanning functionality.",
-  "overview": "MERLIN combines a feed-style home screen with a scanning flow. The project screens show browsing content and using search from the main interface.",
+  "subtitle": "FB2 ebook reader with a local library.",
+  "description": "FB2 ebook reader with a local library.",
+  "overview": "MERLIN scans the device for FB2 files and lists them in a searchable library. Readers can open a book and return to recently opened titles.",
   "cover": "projects/merlin/1.webp",
-  "images": [
-    "projects/merlin/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильная лента с функцией сканирования.",
-      "description": "Мобильная лента с функцией сканирования.",
-      "overview": "MERLIN объединяет главный экран с лентой и сценарий сканирования. На экранах проекта показаны просмотр контента и поиск в основном интерфейсе.",
-      "category": "Мобильное приложение",
+      "subtitle": "Читалка FB2 с локальной библиотекой.",
+      "description": "Читалка FB2 с локальной библиотекой.",
+      "overview": "MERLIN находит FB2-файлы на устройстве и добавляет их в библиотеку с поиском. Можно открыть книгу для чтения и вернуться к недавно открытым книгам.",
+      "category": "Чтение",
       "keyFeatures": [
-        "Лента контента",
-        "Поиск",
-        "Сканирование"
-      ]
+        "Поиск FB2-файлов на устройстве",
+        "Поиск по локальной библиотеке",
+        "Недавно открытые книги"
+      ],
+      "role": "Разработка поиска файлов и книг на Flutter"
     }
   },
-  "category": "Mobile app",
+  "category": "Reading",
   "tags": [
-    "Scanning",
-    "Feed"
+    "Ebooks",
+    "FB2"
   ],
   "keyFeatures": [
-    "Content feed",
-    "Search",
-    "Scanning"
-  ]
+    "Scan the device for FB2 files",
+    "Search the local library",
+    "Recently opened books"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "stack": [
+    "Flutter",
+    "BLoC"
+  ],
+  "role": "Flutter development for file discovery and library search"
 }

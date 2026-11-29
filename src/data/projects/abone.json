@@ -1,21 +1,18 @@
 {
   "slug": "abone",
   "title": "Abone",
-  "subtitle": "A mobile client for the Abone service.",
-  "description": "A mobile client for the Abone service.",
-  "overview": "A Flutter application that presents the Abone web service in a mobile WebView, with a loading screen and push notification integration.",
+  "subtitle": "Mobile access to the Abone service.",
+  "description": "Mobile access to the Abone service.",
+  "overview": "The Flutter app embeds the Abone website, which lets users browse offers. The mobile client also provides push notifications.",
   "cover": "projects/abone/1.webp",
-  "images": [
-    "projects/abone/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильный клиент сервиса Abone.",
-      "description": "Мобильный клиент сервиса Abone.",
-      "overview": "Flutter-приложение открывает веб-сервис Abone внутри WebView; в нём предусмотрены экран загрузки и интеграция push-уведомлений.",
+      "subtitle": "Сервис Abone в мобильном приложении.",
+      "description": "Сервис Abone в мобильном приложении.",
+      "overview": "Приложение на Flutter открывает сайт Abone, где можно смотреть предложения. Мобильный клиент также поддерживает push-уведомления.",
       "category": "Мобильное приложение",
       "keyFeatures": [
-        "Встроенный веб-сервис",
+        "Просмотр предложений Abone",
         "Push-уведомления"
       ]
     }
@@ -24,14 +21,18 @@
   "stack": [
     "Flutter",
     "WebView",
-    "Firebase"
+    "Firebase Cloud Messaging"
   ],
   "tags": [
     "Flutter",
     "WebView"
   ],
   "keyFeatures": [
-    "Embedded web service",
+    "Browse Abone offers",
     "Push notifications"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

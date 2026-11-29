@@ -3,17 +3,16 @@
   "title": "ГрузGO",
   "subtitle": "A cargo taxi service for customers and drivers.",
   "description": "A cargo taxi service for customers and drivers.",
-  "overview": "ГрузGO connects customers and drivers through a mobile cargo taxi workflow. The screens show creating an order, viewing its details and working with locations on a map.",
+  "overview": "Customers enter pickup and drop-off addresses and request a cargo ride. Drivers have a separate workspace for incoming jobs and order details.",
   "cover": "projects/gruzgo/1.webp",
   "images": [
-    "projects/gruzgo/1.webp",
     "projects/gruzgo/2.webp"
   ],
   "locales": {
     "ru": {
       "subtitle": "Сервис грузового такси для клиентов и водителей.",
       "description": "Сервис грузового такси для клиентов и водителей.",
-      "overview": "ГрузGO объединяет клиентов и водителей в мобильном сервисе грузового такси. На экранах показаны создание заказа, его детали и работа с адресами на карте.",
+      "overview": "Клиенты указывают адреса погрузки и выгрузки и создают заявку на перевозку. Водители работают с входящими заказами и деталями перевозки в отдельном кабинете.",
       "category": "Транспорт",
       "keyFeatures": [
         "Сценарии для клиентов и водителей",
@@ -35,5 +34,9 @@
     "Customer and driver workflows",
     "Cargo orders",
     "Map and locations"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

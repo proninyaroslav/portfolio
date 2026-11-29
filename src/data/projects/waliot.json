@@ -1,24 +1,25 @@
 {
   "slug": "waliot",
-  "title": "Waliot",
-  "subtitle": "GPS tracking with a map interface.",
-  "description": "GPS tracking with a map interface.",
-  "overview": "Waliot is a mobile tracking project that captures location and presents it on a map. The showcased screens focus on the map and the position of tracked devices.",
+  "title": "WALIOT.Tracker",
+  "subtitle": "Android GPS tracker with a live map.",
+  "description": "Android GPS tracker with a live map.",
+  "overview": "WALIOT.Tracker turns an Android device into a GPS tracker. The app shows the device’s position on a map and sends location updates to a tracking server while tracking is active.",
   "cover": "projects/waliot/1.webp",
   "images": [
-    "projects/waliot/1.webp",
     "projects/waliot/2.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "GPS-мониторинг с картой.",
-      "description": "GPS-мониторинг с картой.",
-      "overview": "Waliot — мобильный проект для отслеживания местоположения и его отображения на карте. На представленных экранах показана карта и положение отслеживаемых устройств.",
+      "subtitle": "GPS-трекер для Android с картой.",
+      "description": "GPS-трекер для Android с картой.",
+      "overview": "WALIOT.Tracker превращает Android-устройство в GPS-трекер. Приложение показывает положение устройства на карте и отправляет координаты на сервер, пока включён мониторинг.",
       "category": "Мониторинг местоположения",
       "keyFeatures": [
-        "Отслеживание местоположения",
-        "Карта"
-      ]
+        "Запуск и остановка мониторинга",
+        "Положение устройства на карте",
+        "Отправка координат в фоне"
+      ],
+      "role": "Адаптация Android-клиента на базе GPS Tracker"
     }
   },
   "category": "Location tracking",
@@ -27,7 +28,16 @@
     "Maps"
   ],
   "keyFeatures": [
-    "Location tracking",
-    "Map interface"
-  ]
+    "Start and stop tracking",
+    "Device position on a map",
+    "Background location updates"
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose"
+  ],
+  "role": "Android client adaptation based on GPS Tracker"
 }

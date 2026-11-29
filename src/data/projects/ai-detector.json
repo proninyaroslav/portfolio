@@ -1,22 +1,20 @@
 {
   "slug": "ai-detector",
   "title": "AI Detector",
-  "subtitle": "Person detection in a camera feed.",
-  "description": "Person detection in a camera feed.",
-  "overview": "An Android application that analyses the camera image for people and provides an audible alert. The detection screen also lets the user change the alert sound.",
+  "subtitle": "Camera-based person detection with an audible alert.",
+  "description": "Camera-based person detection with an audible alert.",
+  "overview": "The Android app analyses a live camera feed using ML Kit Pose Detection and plays a sound when it detects a person. Users can choose the alert sound or mute it.",
   "cover": "projects/ai-detector/1.webp",
-  "images": [
-    "projects/ai-detector/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Распознавание человека в кадре камеры.",
-      "description": "Распознавание человека в кадре камеры.",
-      "overview": "Android-приложение анализирует изображение с камеры и подаёт звуковой сигнал при обнаружении человека. На экране распознавания можно изменить звук оповещения.",
+      "subtitle": "Обнаружение человека в кадре со звуковым сигналом.",
+      "description": "Обнаружение человека в кадре со звуковым сигналом.",
+      "overview": "Приложение анализирует изображение с камеры с помощью ML Kit Pose Detection и подаёт сигнал, когда обнаруживает человека. Звук можно выбрать или отключить.",
       "category": "Компьютерное зрение",
       "keyFeatures": [
-        "Распознавание человека в кадре",
-        "Настраиваемый звуковой сигнал"
+        "Анализ изображения с камеры",
+        "Обнаружение человека",
+        "Выбор и отключение звукового сигнала"
       ]
     }
   },
@@ -26,7 +24,8 @@
   ],
   "stack": [
     "Kotlin",
-    "Android SDK"
+    "Jetpack Compose",
+    "Google ML Kit"
   ],
   "tags": [
     "Android",
@@ -34,7 +33,8 @@
     "Camera"
   ],
   "keyFeatures": [
-    "Person detection in a camera feed",
-    "Configurable sound alert"
+    "Live camera analysis",
+    "Person detection",
+    "Selectable alert sound and mute"
   ]
 }

@@ -1,24 +1,24 @@
 {
   "slug": "prometey",
-  "title": "Luminar",
-  "subtitle": "A mobile map for working with locations and marks.",
-  "description": "A mobile map for working with locations and marks.",
-  "overview": "Luminar is an Android mapping app with location display, map marks and drawing tools. The project includes routes, areas and KML parsing for working with geographic data.",
+  "title": "Prometey",
+  "subtitle": "Android map tools for markers, routes and areas.",
+  "description": "Android map tools for markers, routes and areas.",
+  "overview": "Prometey lets users mark locations and draw routes or areas on a map. The app supports importing and exporting KML and entering coordinates manually.",
   "cover": "projects/prometey/1.webp",
-  "images": [
-    "projects/prometey/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Мобильная карта для работы с местами и отметками.",
-      "description": "Мобильная карта для работы с местами и отметками.",
-      "overview": "Luminar — картографическое Android-приложение с отображением местоположения, отметками и инструментами рисования. В проекте есть работа с маршрутами и областями, а также разбор KML-данных.",
+      "subtitle": "Отметки, маршруты и области на карте.",
+      "description": "Отметки, маршруты и области на карте.",
+      "overview": "В «Прометее» можно отмечать места и рисовать маршруты или области на карте. Приложение поддерживает импорт и экспорт KML и ручной ввод координат.",
       "category": "Карты",
       "keyFeatures": [
-        "Местоположение и отметки на карте",
-        "Маршруты и области",
-        "Разбор KML"
-      ]
+        "Геолокация и отметки на карте",
+        "Рисование маршрутов и областей",
+        "Импорт и экспорт KML",
+        "Ручной ввод координат"
+      ],
+      "role": "Разработка инструментов рисования на карте и обмена KML на Android",
+      "title": "Прометей"
     }
   },
   "category": "Maps",
@@ -27,15 +27,18 @@
   ],
   "stack": [
     "Kotlin",
-    "Android SDK"
+    "Jetpack Compose",
+    "Google Maps"
   ],
   "tags": [
     "Maps",
     "Geolocation"
   ],
   "keyFeatures": [
-    "Location and map marks",
-    "Routes and areas",
-    "KML parsing"
-  ]
+    "Location and map markers",
+    "Draw routes and areas",
+    "KML import and export",
+    "Manual coordinate entry"
+  ],
+  "role": "Android development for map drawing and KML exchange"
 }

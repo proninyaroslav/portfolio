@@ -1,40 +1,46 @@
 {
   "slug": "imperial-ritual",
   "title": "Imperial Ritual",
-  "subtitle": "A social platform with profiles and places.",
-  "description": "A social platform with profiles and places.",
-  "overview": "Imperial Ritual is a mobile social platform with profiles, search, photos and location-related pages. Its interface connects personal information with places and community content.",
+  "subtitle": "Burial-site search and memorial care services.",
+  "description": "Burial-site search and memorial care services.",
+  "overview": "Imperial Ritual lets users search for burial sites and register a site with photos and coordinates. It also includes profiles for funeral service providers and in-app chat.",
   "cover": "projects/imperial-ritual/1.webp",
   "images": [
-    "projects/imperial-ritual/1.webp",
     "projects/imperial-ritual/2.webp",
     "projects/imperial-ritual/3.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "Социальная платформа с профилями и местами.",
-      "description": "Социальная платформа с профилями и местами.",
-      "overview": "Imperial Ritual — мобильная социальная платформа с профилями, поиском, фотографиями и страницами мест. Интерфейс объединяет личную информацию, места и контент сообщества.",
-      "category": "Общение",
+      "subtitle": "Поиск мест захоронения и услуги по уходу за ними.",
+      "description": "Поиск мест захоронения и услуги по уходу за ними.",
+      "overview": "В Imperial Ritual можно найти место захоронения или зарегистрировать новое, приложив фотографии и координаты. В приложении также есть профили ритуальных служб и чат.",
+      "category": "Услуги",
       "keyFeatures": [
-        "Профили и поиск",
-        "Фотографии",
-        "Страницы мест"
-      ]
+        "Поиск мест захоронения",
+        "Регистрация захоронений с координатами и фотографиями",
+        "Профили ритуальных служб и чат"
+      ],
+      "role": "Разработка чата на Flutter и интеграция с iOS"
     }
   },
-  "category": "Social",
+  "category": "Services",
   "stack": [
     "Flutter",
     "BLoC"
   ],
   "tags": [
-    "Social",
-    "Maps"
+    "Memorial care",
+    "Maps",
+    "Messaging"
   ],
   "keyFeatures": [
-    "Profiles and search",
-    "Photos",
-    "Location-related pages"
-  ]
+    "Burial-site search",
+    "Site registration with coordinates and photos",
+    "Funeral service profiles and chat"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "role": "Flutter development for messaging and iOS integration"
 }

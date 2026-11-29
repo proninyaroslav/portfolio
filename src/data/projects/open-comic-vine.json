@@ -6,7 +6,6 @@
   "overview": "OpenComicVine makes the Comic Vine wiki available on Android: users can browse characters, issues and volumes, explore recent additions, search and save favourites.",
   "cover": "projects/open-comic-vine/1.webp",
   "images": [
-    "projects/open-comic-vine/1.webp",
     "projects/open-comic-vine/2.webp",
     "projects/open-comic-vine/3.webp",
     "projects/open-comic-vine/4.webp"
@@ -16,18 +15,23 @@
       "subtitle": "Клиент Comic Vine для Android с открытым исходным кодом.",
       "description": "Клиент Comic Vine для Android с открытым исходным кодом.",
       "overview": "OpenComicVine переносит энциклопедию Comic Vine на Android: можно изучать персонажей, выпуски и серии, смотреть последние добавления, искать и сохранять избранное.",
-      "category": "Open source",
+      "category": "Открытый исходный код",
       "keyFeatures": [
         "Персонажи, выпуски и серии",
         "Поиск и новые материалы",
         "Избранное"
-      ]
+      ],
+      "role": "Автор и разработчик"
     }
   },
   "links": [
     {
       "label": "GitHub",
       "href": "https://github.com/proninyaroslav/OpenComicVine"
+    },
+    {
+      "label": "F-Droid",
+      "href": "https://f-droid.org/packages/org.proninyaroslav.opencomicvine/"
     }
   ],
   "category": "Open Source",
@@ -43,5 +47,10 @@
     "Characters, issues and volumes",
     "Search and recent additions",
     "Favourites"
+  ],
+  "role": "Original author and developer",
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose"
   ]
 }

@@ -1,23 +1,22 @@
 {
   "slug": "cheap-flights",
-  "title": "Cheap Flights",
-  "subtitle": "Flight and hotel search in one mobile interface.",
-  "description": "Flight and hotel search in one mobile interface.",
-  "overview": "A travel app with separate flight and hotel search forms, designed to make both booking paths accessible from a phone.",
+  "title": "Cheap Flights – Ural Tickets",
+  "subtitle": "Flight and hotel search in the Ural Tickets Android app.",
+  "description": "Flight and hotel search in the Ural Tickets Android app.",
+  "overview": "Ural Tickets lets travellers search for flights and hotels. After choosing a flight offer, the user continues to the provider’s site to book or pay.",
   "cover": "projects/cheap-flights/1.webp",
-  "images": [
-    "projects/cheap-flights/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Поиск авиабилетов и отелей в одном приложении.",
-      "description": "Поиск авиабилетов и отелей в одном приложении.",
-      "overview": "Туристическое приложение с отдельными формами поиска авиабилетов и отелей, позволяющее перейти к бронированию с телефона.",
+      "subtitle": "Поиск авиабилетов и отелей в Android-приложении «Урал Билеты».",
+      "description": "Поиск авиабилетов и отелей в Android-приложении «Урал Билеты».",
+      "overview": "В приложении «Урал Билеты» можно найти авиабилеты и отели. После выбора авиабилета пользователь переходит на сайт поставщика для бронирования или оплаты.",
       "category": "Путешествия",
       "keyFeatures": [
         "Поиск авиабилетов",
-        "Поиск отелей"
-      ]
+        "Поиск отелей",
+        "Бронирование на сайте поставщика"
+      ],
+      "title": "Урал Билеты"
     }
   },
   "category": "Travel",
@@ -28,6 +27,20 @@
   ],
   "keyFeatures": [
     "Flight search",
-    "Hotel search"
+    "Hotel search",
+    "Booking via the provider’s website"
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose"
+  ],
+  "links": [
+    {
+      "label": "Google Play",
+      "href": "https://play.google.com/store/apps/details?id=com.aviabileti.airtsf"
+    }
   ]
 }

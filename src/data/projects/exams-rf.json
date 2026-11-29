@@ -3,10 +3,9 @@
   "title": "Экзамены РФ",
   "subtitle": "Practice and tests for migrants preparing for Russian exams.",
   "description": "Practice and tests for migrants preparing for Russian exams.",
-  "overview": "Экзамены РФ offers training questions and tests with results, helping users prepare for exams. The app also includes a personal area and a record of completed tests.",
+  "overview": "The app lets people preparing for Russian migration exams practise with sample questions, take tests and review their results in a personal account.",
   "cover": "projects/exams-rf/1.webp",
   "images": [
-    "projects/exams-rf/1.webp",
     "projects/exams-rf/2.webp",
     "projects/exams-rf/3.webp",
     "projects/exams-rf/4.webp",
@@ -16,7 +15,7 @@
     "ru": {
       "subtitle": "Тренировки и тесты для подготовки мигрантов к экзаменам в России.",
       "description": "Тренировки и тесты для подготовки мигрантов к экзаменам в России.",
-      "overview": "«Экзамены РФ» предлагает тренировочные вопросы и тесты с результатами для подготовки к экзаменам. В приложении также есть личный кабинет и список пройденных тестов.",
+      "overview": "Приложение помогает подготовиться к экзаменам для мигрантов в России. В нём можно разобрать тренировочные вопросы, пройти тесты и посмотреть результаты в личном кабинете.",
       "category": "Образование",
       "keyFeatures": [
         "Тренировочные вопросы",
@@ -39,5 +38,9 @@
     "Practice questions",
     "Tests and results",
     "Completed test history"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

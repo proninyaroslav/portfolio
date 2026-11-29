@@ -1,22 +1,19 @@
 {
   "slug": "aerosell",
   "title": "Aerosell",
-  "subtitle": "Flight and hotel booking on mobile.",
-  "description": "Flight and hotel booking on mobile.",
-  "overview": "A mobile travel service bringing flight and hotel search into one interface, with separate booking flows for each.",
+  "subtitle": "Flight and hotel search for Android.",
+  "description": "Flight and hotel search for Android.",
+  "overview": "AeroSell provides separate search forms for flights and hotels. Travellers can enter route or destination and dates before continuing to the booking provider.",
   "cover": "projects/aerosell/1.webp",
-  "images": [
-    "projects/aerosell/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Бронирование авиабилетов и отелей с телефона.",
-      "description": "Бронирование авиабилетов и отелей с телефона.",
-      "overview": "Мобильный туристический сервис объединяет поиск авиабилетов и отелей в одном интерфейсе, предоставляя отдельные сценарии бронирования.",
+      "subtitle": "Поиск авиабилетов и отелей на Android.",
+      "description": "Поиск авиабилетов и отелей на Android.",
+      "overview": "В AeroSell есть отдельные формы поиска авиабилетов и отелей. Пользователь указывает маршрут или место проживания и даты, затем переходит к поставщику для бронирования.",
       "category": "Путешествия",
       "keyFeatures": [
-        "Поиск авиабилетов",
-        "Поиск отелей"
+        "Поиск авиабилетов по маршруту и дате",
+        "Поиск отелей по направлению и датам"
       ]
     }
   },
@@ -25,7 +22,8 @@
     "Android"
   ],
   "stack": [
-    "Android SDK"
+    "Kotlin",
+    "Jetpack Compose"
   ],
   "tags": [
     "Travel",
@@ -33,7 +31,7 @@
     "Hotels"
   ],
   "keyFeatures": [
-    "Flight search",
-    "Hotel search"
+    "Flight search by route and date",
+    "Hotel search by destination and dates"
   ]
 }

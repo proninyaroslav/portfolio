@@ -5,9 +5,6 @@
   "description": "A mobile app with bank payment integration.",
   "overview": "The showcased work in PR Ambassador covers account top-ups through a T-Bank payment page opened in a WebView, replacing the earlier payment SDK integration.",
   "cover": "projects/pr-ambassador/1.webp",
-  "images": [
-    "projects/pr-ambassador/1.webp"
-  ],
   "locales": {
     "ru": {
       "subtitle": "Мобильное приложение с интеграцией банковской оплаты.",
@@ -17,7 +14,8 @@
       "keyFeatures": [
         "Пополнение счёта",
         "Интеграция платёжной страницы Т-Банка"
-      ]
+      ],
+      "role": "Интеграция платежей на Android"
     }
   },
   "category": "Payments",
@@ -36,5 +34,6 @@
   "keyFeatures": [
     "Account top-ups",
     "T-Bank payment page integration"
-  ]
+  ],
+  "role": "Android payment integration"
 }

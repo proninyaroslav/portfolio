@@ -1,24 +1,25 @@
 {
   "slug": "to-do-school",
-  "title": "To do school",
-  "subtitle": "An electronic school diary with a calendar.",
-  "description": "An electronic school diary with a calendar.",
-  "overview": "A mobile school diary that brings a calendar and study information into a single interface. The showcased screens cover the main page and calendar views.",
+  "title": "LittleDragons",
+  "subtitle": "Android school diary for Little Dragons primary school.",
+  "description": "Android school diary for Little Dragons primary school.",
+  "overview": "Parents can view their child’s grades, class schedule and school events. Teachers can manage events, schedules and grades.",
   "cover": "projects/to-do-school/1.webp",
   "images": [
-    "projects/to-do-school/1.webp",
     "projects/to-do-school/2.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "Электронный школьный дневник с календарём.",
-      "description": "Электронный школьный дневник с календарём.",
-      "overview": "Мобильный школьный дневник объединяет календарь и учебную информацию. На представленных экранах показаны главная страница и календарь.",
+      "subtitle": "Электронный дневник начальной школы Little Dragons для Android.",
+      "description": "Электронный дневник начальной школы Little Dragons для Android.",
+      "overview": "Родители могут просматривать оценки ребёнка, расписание занятий и школьные мероприятия. Учителя могут редактировать расписание, добавлять мероприятия и выставлять оценки.",
       "category": "Образование",
       "keyFeatures": [
-        "Школьный дневник",
-        "Календарь"
-      ]
+        "Кабинеты родителя и учителя",
+        "Календарь школьных мероприятий",
+        "Расписание и оценки"
+      ],
+      "role": "Android-разработка"
     }
   },
   "category": "Education",
@@ -27,7 +28,17 @@
     "Calendar"
   ],
   "keyFeatures": [
-    "School diary",
-    "Calendar"
-  ]
+    "Parent and teacher accounts",
+    "School event calendar",
+    "Class schedules and grades"
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Firebase"
+  ],
+  "role": "Android development"
 }

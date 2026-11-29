@@ -6,29 +6,37 @@
   "overview": "LibreTrack tracks postal items directly on the device using carrier accounts, without a third-party tracking service. It combines tracking history, background updates and notifications with barcode scanning, filtering and archiving.",
   "cover": "projects/libretrack/1.webp",
   "images": [
-    "projects/libretrack/1.webp",
     "projects/libretrack/2.webp",
     "projects/libretrack/3.webp",
     "projects/libretrack/4.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "Приватное отслеживание посылок разных перевозчиков.",
-      "description": "Приватное отслеживание посылок разных перевозчиков.",
-      "overview": "LibreTrack отслеживает отправления непосредственно на устройстве через аккаунты почтовых служб, без стороннего сервиса-посредника. Приложение объединяет историю перемещений, фоновые обновления и уведомления со сканированием штрихкодов, фильтрацией и архивом.",
-      "category": "Open source",
+      "subtitle": "Отслеживание посылок напрямую через перевозчиков.",
+      "description": "Отслеживание посылок напрямую через перевозчиков.",
+      "overview": "LibreTrack получает данные об отправлениях напрямую через аккаунты почтовых служб. Приложение хранит историю отслеживания, обновляет статусы в фоне, сканирует штрихкоды и позволяет архивировать номера.",
+      "category": "Открытый исходный код",
       "keyFeatures": [
         "Интеграция с аккаунтами перевозчиков",
         "История отслеживания и фоновые обновления",
         "Сканирование штрихкодов",
         "Фильтрация и архив отправлений"
-      ]
+      ],
+      "role": "Автор и разработчик"
     }
   },
   "links": [
     {
       "label": "GitHub",
       "href": "https://github.com/proninyaroslav/libretrack"
+    },
+    {
+      "label": "F-Droid",
+      "href": "https://f-droid.org/packages/org.proninyaroslav.libretrack/"
+    },
+    {
+      "label": "Flathub",
+      "href": "https://flathub.org/apps/details/ru.proninyaroslav.libretrack"
     }
   ],
   "category": "Open Source",
@@ -49,5 +57,6 @@
     "Tracking history and background updates",
     "Barcode scanning",
     "Filtering and archiving"
-  ]
+  ],
+  "role": "Original author and developer"
 }

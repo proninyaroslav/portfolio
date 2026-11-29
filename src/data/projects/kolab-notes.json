@@ -1,23 +1,22 @@
 {
   "slug": "kolab-notes",
   "title": "Kolab Notes",
-  "subtitle": "Notes for Android with Kolab synchronisation.",
-  "description": "Notes for Android with Kolab synchronisation.",
-  "overview": "Kolab Notes is an Android note-taking app with integrated synchronisation through Kolab. The showcased screens focus on creating and editing a note.",
+  "subtitle": "Open-source Android notes app with Kolab and IMAP sync.",
+  "description": "Open-source Android notes app with Kolab and IMAP sync.",
+  "overview": "Kolab Notes organises notes into notebooks and tags and can sync them with Kolab and IMAP servers in Kolab v3 format. My contributions included handwriting and drawing, printing, and the Russian translation.",
   "cover": "projects/kolab-notes/1.webp",
-  "images": [
-    "projects/kolab-notes/1.webp"
-  ],
   "locales": {
     "ru": {
-      "subtitle": "Заметки для Android с синхронизацией Kolab.",
-      "description": "Заметки для Android с синхронизацией Kolab.",
-      "overview": "Kolab Notes — приложение для создания заметок на Android со встроенной синхронизацией через Kolab. На представленных экранах показано создание и редактирование заметки.",
-      "category": "Open source",
+      "subtitle": "Заметки для Android с открытым исходным кодом и синхронизацией через Kolab и IMAP.",
+      "description": "Заметки для Android с открытым исходным кодом и синхронизацией через Kolab и IMAP.",
+      "overview": "Kolab Notes позволяет группировать заметки по блокнотам и тегам и синхронизировать их с серверами Kolab и IMAP в формате Kolab v3. Мой вклад — рукописный ввод и рисование, печать заметок и перевод на русский язык.",
+      "category": "Открытый исходный код",
       "keyFeatures": [
-        "Создание и редактирование заметок",
-        "Синхронизация с Kolab"
-      ]
+        "Блокноты и теги",
+        "Синхронизация с Kolab и IMAP",
+        "Рукописный ввод, рисование и печать"
+      ],
+      "role": "Участник проекта с открытым исходным кодом"
     }
   },
   "category": "Open Source",
@@ -30,7 +29,19 @@
     "Kolab"
   ],
   "keyFeatures": [
-    "Create and edit notes",
-    "Kolab synchronisation"
+    "Notebooks and tags",
+    "Kolab and IMAP synchronisation",
+    "Handwriting, drawing and printing"
+  ],
+  "stack": [
+    "Java",
+    "Android SDK"
+  ],
+  "role": "Open-source contributor",
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/konradrenner/kolabnotes-android"
+    }
   ]
 }

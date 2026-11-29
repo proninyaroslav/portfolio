@@ -3,17 +3,16 @@
   "title": "Кто звонил",
   "subtitle": "Phone number lookup and spam checking.",
   "description": "Phone number lookup and spam checking.",
-  "overview": "Кто звонил helps users look up phone numbers and inspect search results. The Flutter project also includes search history, notes, contacts and forum functionality.",
+  "overview": "Users can look up an unfamiliar phone number, see available spam reports and return to previous searches. The app also includes notes and a discussion forum.",
   "cover": "projects/whocalls/1.webp",
   "images": [
-    "projects/whocalls/1.webp",
     "projects/whocalls/2.webp"
   ],
   "locales": {
     "ru": {
       "subtitle": "Поиск телефонных номеров и проверка на спам.",
       "description": "Поиск телефонных номеров и проверка на спам.",
-      "overview": "«Кто звонил» помогает искать телефонные номера и просматривать результаты проверки. В Flutter-проекте также предусмотрены история поиска, заметки, контакты и форум.",
+      "overview": "В приложении можно проверить незнакомый номер, посмотреть доступные отметки о спаме и вернуться к прошлым запросам. Есть заметки и форум для обсуждений.",
       "category": "Утилиты",
       "keyFeatures": [
         "Поиск телефонных номеров",
@@ -35,5 +34,9 @@
     "Phone number search",
     "Search history",
     "Notes and forum"
+  ],
+  "platforms": [
+    "Android",
+    "iOS"
   ]
 }

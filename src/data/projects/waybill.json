@@ -1,24 +1,25 @@
 {
   "slug": "waybill",
-  "title": "Путевой лист",
-  "subtitle": "Automated creation of PDF waybills.",
-  "description": "Automated creation of PDF waybills.",
-  "overview": "A mobile waybill workflow that helps users enter trip information and generate a PDF document. The project also includes a server-side API.",
+  "title": "On My Way",
+  "subtitle": "Create and download vehicle waybills in PDF.",
+  "description": "Create and download vehicle waybills in PDF.",
+  "overview": "Drivers use the Android app to start and finish a shift and submit odometer readings. The backend generates the waybill as a PDF that can be downloaded from the app.",
   "cover": "projects/waybill/1.webp",
   "images": [
-    "projects/waybill/1.webp",
     "projects/waybill/2.webp"
   ],
   "locales": {
     "ru": {
-      "subtitle": "Автоматическое создание путевых листов в PDF.",
-      "description": "Автоматическое создание путевых листов в PDF.",
-      "overview": "Мобильный сценарий помогает заполнить данные поездки и сформировать путевой лист в PDF. В состав проекта также входит серверный API.",
+      "subtitle": "Оформление и скачивание путевых листов в PDF.",
+      "description": "Оформление и скачивание путевых листов в PDF.",
+      "overview": "Водители открывают и закрывают смену в Android-приложении и передают показания одометра. Сервер формирует путевой лист в PDF, который можно скачать в приложении.",
       "category": "Бизнес-инструменты",
       "keyFeatures": [
-        "Ввод данных поездки",
-        "Создание путевого листа в PDF"
-      ]
+        "Начало и завершение смены",
+        "Передача показаний одометра",
+        "Формирование и скачивание путевого листа в PDF"
+      ],
+      "title": "Нам по пути"
     }
   },
   "category": "Business tools",
@@ -27,7 +28,16 @@
     "Transport"
   ],
   "keyFeatures": [
-    "Trip information entry",
-    "PDF waybill generation"
+    "Start and finish a shift",
+    "Submit odometer readings",
+    "Generate and download PDF waybills"
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose",
+    "NestJS"
   ]
 }
