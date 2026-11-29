@@ -1,0 +1,33 @@
+{
+  "slug": "to-do-school",
+  "title": "To do school",
+  "subtitle": "An electronic school diary with a calendar.",
+  "description": "An electronic school diary with a calendar.",
+  "overview": "A mobile school diary that brings a calendar and study information into a single interface. The showcased screens cover the main page and calendar views.",
+  "cover": "projects/to-do-school/1.webp",
+  "images": [
+    "projects/to-do-school/1.webp",
+    "projects/to-do-school/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Электронный школьный дневник с календарём.",
+      "description": "Электронный школьный дневник с календарём.",
+      "overview": "Мобильный школьный дневник объединяет календарь и учебную информацию. На представленных экранах показаны главная страница и календарь.",
+      "category": "Образование",
+      "keyFeatures": [
+        "Школьный дневник",
+        "Календарь"
+      ]
+    }
+  },
+  "category": "Education",
+  "tags": [
+    "School",
+    "Calendar"
+  ],
+  "keyFeatures": [
+    "School diary",
+    "Calendar"
+  ]
+}

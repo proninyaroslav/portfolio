@@ -1,0 +1,39 @@
+{
+  "slug": "pomelo",
+  "title": "Pomelo",
+  "subtitle": "A mobile WebView client for Pomelo.",
+  "description": "A mobile WebView client for Pomelo.",
+  "overview": "A Flutter client that opens the Pomelo web service in a mobile interface, with connectivity handling and push notification integration.",
+  "cover": "projects/pomelo/1.webp",
+  "images": [
+    "projects/pomelo/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильный WebView-клиент Pomelo.",
+      "description": "Мобильный WebView-клиент Pomelo.",
+      "overview": "Flutter-клиент открывает веб-сервис Pomelo в мобильном интерфейсе, обрабатывает отсутствие сети и интегрирует push-уведомления.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Встроенный веб-сервис",
+        "Обработка отсутствия сети",
+        "Push-уведомления"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "stack": [
+    "Flutter",
+    "WebView",
+    "Firebase"
+  ],
+  "tags": [
+    "Flutter",
+    "WebView"
+  ],
+  "keyFeatures": [
+    "Embedded web service",
+    "Offline handling",
+    "Push notifications"
+  ]
+}

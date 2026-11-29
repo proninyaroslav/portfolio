@@ -1,0 +1,39 @@
+{
+  "slug": "whocalls",
+  "title": "Кто звонил",
+  "subtitle": "Phone number lookup and spam checking.",
+  "description": "Phone number lookup and spam checking.",
+  "overview": "Кто звонил helps users look up phone numbers and inspect search results. The Flutter project also includes search history, notes, contacts and forum functionality.",
+  "cover": "projects/whocalls/1.webp",
+  "images": [
+    "projects/whocalls/1.webp",
+    "projects/whocalls/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Поиск телефонных номеров и проверка на спам.",
+      "description": "Поиск телефонных номеров и проверка на спам.",
+      "overview": "«Кто звонил» помогает искать телефонные номера и просматривать результаты проверки. В Flutter-проекте также предусмотрены история поиска, заметки, контакты и форум.",
+      "category": "Утилиты",
+      "keyFeatures": [
+        "Поиск телефонных номеров",
+        "История поиска",
+        "Заметки и форум"
+      ]
+    }
+  },
+  "category": "Utilities",
+  "stack": [
+    "Flutter",
+    "BLoC"
+  ],
+  "tags": [
+    "Phone lookup",
+    "Spam"
+  ],
+  "keyFeatures": [
+    "Phone number search",
+    "Search history",
+    "Notes and forum"
+  ]
+}

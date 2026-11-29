@@ -1,0 +1,50 @@
+{
+  "slug": "blink-comparison",
+  "title": "Blink Comparison",
+  "subtitle": "Compare tamper-evident seals by rapidly switching between photos.",
+  "description": "Compare tamper-evident seals by rapidly switching between photos.",
+  "overview": "Blink Comparison helps users spot changes in a seal or pattern by alternating between a stored reference image and a new photo. It assists with positioning the camera and can encrypt reference images on the device.",
+  "cover": "projects/blink-comparison/1.webp",
+  "images": [
+    "projects/blink-comparison/1.webp",
+    "projects/blink-comparison/2.webp",
+    "projects/blink-comparison/3.webp",
+    "projects/blink-comparison/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Сравнение защитных пломб быстрым переключением фотографий.",
+      "description": "Сравнение защитных пломб быстрым переключением фотографий.",
+      "overview": "Blink Comparison помогает заметить изменения пломбы или рисунка, быстро чередуя эталонное и новое изображения. Приложение помогает расположить камеру и поддерживает шифрование эталонных фотографий на устройстве.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Сравнение эталонного и нового изображений",
+        "Помощь с положением камеры",
+        "Шифрование эталонных изображений по желанию"
+      ]
+    }
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/proninyaroslav/blink-comparison"
+    }
+  ],
+  "category": "Open Source",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Flutter"
+  ],
+  "tags": [
+    "Open Source",
+    "Image comparison",
+    "Privacy"
+  ],
+  "keyFeatures": [
+    "Reference and current image comparison",
+    "Camera positioning assistance",
+    "Optional reference image encryption"
+  ]
+}

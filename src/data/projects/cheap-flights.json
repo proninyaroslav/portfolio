@@ -1,0 +1,33 @@
+{
+  "slug": "cheap-flights",
+  "title": "Cheap Flights",
+  "subtitle": "Flight and hotel search in one mobile interface.",
+  "description": "Flight and hotel search in one mobile interface.",
+  "overview": "A travel app with separate flight and hotel search forms, designed to make both booking paths accessible from a phone.",
+  "cover": "projects/cheap-flights/1.webp",
+  "images": [
+    "projects/cheap-flights/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Поиск авиабилетов и отелей в одном приложении.",
+      "description": "Поиск авиабилетов и отелей в одном приложении.",
+      "overview": "Туристическое приложение с отдельными формами поиска авиабилетов и отелей, позволяющее перейти к бронированию с телефона.",
+      "category": "Путешествия",
+      "keyFeatures": [
+        "Поиск авиабилетов",
+        "Поиск отелей"
+      ]
+    }
+  },
+  "category": "Travel",
+  "tags": [
+    "Travel",
+    "Flights",
+    "Hotels"
+  ],
+  "keyFeatures": [
+    "Flight search",
+    "Hotel search"
+  ]
+}

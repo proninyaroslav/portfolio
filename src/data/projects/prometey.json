@@ -1,0 +1,41 @@
+{
+  "slug": "prometey",
+  "title": "Luminar",
+  "subtitle": "A mobile map for working with locations and marks.",
+  "description": "A mobile map for working with locations and marks.",
+  "overview": "Luminar is an Android mapping app with location display, map marks and drawing tools. The project includes routes, areas and KML parsing for working with geographic data.",
+  "cover": "projects/prometey/1.webp",
+  "images": [
+    "projects/prometey/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильная карта для работы с местами и отметками.",
+      "description": "Мобильная карта для работы с местами и отметками.",
+      "overview": "Luminar — картографическое Android-приложение с отображением местоположения, отметками и инструментами рисования. В проекте есть работа с маршрутами и областями, а также разбор KML-данных.",
+      "category": "Карты",
+      "keyFeatures": [
+        "Местоположение и отметки на карте",
+        "Маршруты и области",
+        "Разбор KML"
+      ]
+    }
+  },
+  "category": "Maps",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android SDK"
+  ],
+  "tags": [
+    "Maps",
+    "Geolocation"
+  ],
+  "keyFeatures": [
+    "Location and map marks",
+    "Routes and areas",
+    "KML parsing"
+  ]
+}

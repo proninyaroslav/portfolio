@@ -1,0 +1,52 @@
+{
+  "slug": "download-navi",
+  "title": "Download Navi",
+  "subtitle": "An open-source Android download manager.",
+  "description": "An open-source Android download manager.",
+  "overview": "Download Navi supports background and parallel downloads, pause and resume, multipart transfers, speed limits and network controls. It also offers a built-in browser and automatic archive extraction.",
+  "cover": "projects/download-navi/1.webp",
+  "images": [
+    "projects/download-navi/1.webp",
+    "projects/download-navi/2.webp",
+    "projects/download-navi/3.webp",
+    "projects/download-navi/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Менеджер загрузок для Android с открытым исходным кодом.",
+      "description": "Менеджер загрузок для Android с открытым исходным кодом.",
+      "overview": "Download Navi поддерживает фоновые и параллельные загрузки, паузу и возобновление, загрузку по частям, ограничение скорости и настройки сети. Есть встроенный браузер и автоматическая распаковка архивов.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Пауза и возобновление загрузок",
+        "Параллельные загрузки и загрузка по частям",
+        "Ограничение скорости и настройки сети",
+        "Встроенный браузер и распаковка архивов"
+      ]
+    }
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/proninyaroslav/download-navi"
+    }
+  ],
+  "category": "Open Source",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Android SDK"
+  ],
+  "tags": [
+    "Open Source",
+    "Downloads",
+    "Android"
+  ],
+  "keyFeatures": [
+    "Pause and resume downloads",
+    "Parallel and multipart downloads",
+    "Speed and network controls",
+    "Built-in browser and archive extraction"
+  ]
+}

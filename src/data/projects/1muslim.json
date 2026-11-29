@@ -1,0 +1,42 @@
+{
+  "slug": "1muslim",
+  "title": "1Muslim",
+  "subtitle": "Prayer times and religious content for Muslim users.",
+  "description": "Prayer times and religious content for Muslim users.",
+  "overview": "An Android app that shows prayer schedules for selected cities. Schedules can come from a bundled or updated database or be calculated on the device; the screens also present religious content.",
+  "cover": "projects/1muslim/1.webp",
+  "images": [
+    "projects/1muslim/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Расписание молитв и религиозный контент для мусульман.",
+      "description": "Расписание молитв и религиозный контент для мусульман.",
+      "overview": "Android-приложение показывает время молитв для выбранных городов. Расписание берётся из встроенной или обновляемой базы либо рассчитывается на устройстве; в интерфейсе также представлен религиозный контент.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Расписание молитв для выбранных городов",
+        "Расчёт расписания на устройстве",
+        "Религиозный контент"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Java",
+    "Android SDK"
+  ],
+  "tags": [
+    "Android",
+    "Prayer times"
+  ],
+  "keyFeatures": [
+    "Prayer times for selected cities",
+    "On-device schedule calculation",
+    "Religious content"
+  ]
+}

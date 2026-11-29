@@ -1,0 +1,37 @@
+{
+  "slug": "chatmaster",
+  "title": "Chatmaster",
+  "subtitle": "A mobile service for professionals and their clients.",
+  "description": "A mobile service for professionals and their clients.",
+  "overview": "Chatmaster connects service professionals and clients through profiles, requests and conversations. Its mobile interface brings communication and service information together.",
+  "cover": "projects/chatmaster/1.webp",
+  "images": [
+    "projects/chatmaster/1.webp",
+    "projects/chatmaster/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильный сервис для мастеров и клиентов.",
+      "description": "Мобильный сервис для мастеров и клиентов.",
+      "overview": "Chatmaster объединяет мастеров и клиентов через профили, заявки и переписку. Мобильный интерфейс собирает общение и информацию об услугах в одном приложении.",
+      "category": "Услуги",
+      "keyFeatures": [
+        "Профили мастеров и клиентов",
+        "Заявки и переписка"
+      ]
+    }
+  },
+  "category": "Services",
+  "stack": [
+    "Flutter",
+    "BLoC"
+  ],
+  "tags": [
+    "Messaging",
+    "Services"
+  ],
+  "keyFeatures": [
+    "Professional and client profiles",
+    "Requests and conversations"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "waybill",
+  "title": "Путевой лист",
+  "subtitle": "Automated creation of PDF waybills.",
+  "description": "Automated creation of PDF waybills.",
+  "overview": "A mobile waybill workflow that helps users enter trip information and generate a PDF document. The project also includes a server-side API.",
+  "cover": "projects/waybill/1.webp",
+  "images": [
+    "projects/waybill/1.webp",
+    "projects/waybill/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Автоматическое создание путевых листов в PDF.",
+      "description": "Автоматическое создание путевых листов в PDF.",
+      "overview": "Мобильный сценарий помогает заполнить данные поездки и сформировать путевой лист в PDF. В состав проекта также входит серверный API.",
+      "category": "Бизнес-инструменты",
+      "keyFeatures": [
+        "Ввод данных поездки",
+        "Создание путевого листа в PDF"
+      ]
+    }
+  },
+  "category": "Business tools",
+  "tags": [
+    "PDF",
+    "Transport"
+  ],
+  "keyFeatures": [
+    "Trip information entry",
+    "PDF waybill generation"
+  ]
+}

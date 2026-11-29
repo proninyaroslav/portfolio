@@ -1,0 +1,37 @@
+{
+  "slug": "rendator",
+  "title": "Rendator",
+  "subtitle": "A mobile client for the Rendator service.",
+  "description": "A mobile client for the Rendator service.",
+  "overview": "A Flutter WebView client that brings the Rendator web interface to mobile and integrates push notifications.",
+  "cover": "projects/rendator/1.webp",
+  "images": [
+    "projects/rendator/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильный клиент сервиса Rendator.",
+      "description": "Мобильный клиент сервиса Rendator.",
+      "overview": "Flutter-клиент открывает веб-интерфейс Rendator на мобильном устройстве и включает интеграцию push-уведомлений.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Встроенный веб-сервис",
+        "Push-уведомления"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "stack": [
+    "Flutter",
+    "WebView",
+    "Firebase"
+  ],
+  "tags": [
+    "Flutter",
+    "WebView"
+  ],
+  "keyFeatures": [
+    "Embedded web service",
+    "Push notifications"
+  ]
+}

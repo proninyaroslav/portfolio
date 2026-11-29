@@ -1,0 +1,40 @@
+{
+  "slug": "ai-detector",
+  "title": "AI Detector",
+  "subtitle": "Person detection in a camera feed.",
+  "description": "Person detection in a camera feed.",
+  "overview": "An Android application that analyses the camera image for people and provides an audible alert. The detection screen also lets the user change the alert sound.",
+  "cover": "projects/ai-detector/1.webp",
+  "images": [
+    "projects/ai-detector/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Распознавание человека в кадре камеры.",
+      "description": "Распознавание человека в кадре камеры.",
+      "overview": "Android-приложение анализирует изображение с камеры и подаёт звуковой сигнал при обнаружении человека. На экране распознавания можно изменить звук оповещения.",
+      "category": "Компьютерное зрение",
+      "keyFeatures": [
+        "Распознавание человека в кадре",
+        "Настраиваемый звуковой сигнал"
+      ]
+    }
+  },
+  "category": "Computer vision",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android SDK"
+  ],
+  "tags": [
+    "Android",
+    "Computer vision",
+    "Camera"
+  ],
+  "keyFeatures": [
+    "Person detection in a camera feed",
+    "Configurable sound alert"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "abone",
+  "title": "Abone",
+  "subtitle": "A mobile client for the Abone service.",
+  "description": "A mobile client for the Abone service.",
+  "overview": "A Flutter application that presents the Abone web service in a mobile WebView, with a loading screen and push notification integration.",
+  "cover": "projects/abone/1.webp",
+  "images": [
+    "projects/abone/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильный клиент сервиса Abone.",
+      "description": "Мобильный клиент сервиса Abone.",
+      "overview": "Flutter-приложение открывает веб-сервис Abone внутри WebView; в нём предусмотрены экран загрузки и интеграция push-уведомлений.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Встроенный веб-сервис",
+        "Push-уведомления"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "stack": [
+    "Flutter",
+    "WebView",
+    "Firebase"
+  ],
+  "tags": [
+    "Flutter",
+    "WebView"
+  ],
+  "keyFeatures": [
+    "Embedded web service",
+    "Push notifications"
+  ]
+}

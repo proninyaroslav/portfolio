@@ -1,0 +1,43 @@
+{
+  "slug": "exams-rf",
+  "title": "Экзамены РФ",
+  "subtitle": "Practice and tests for migrants preparing for Russian exams.",
+  "description": "Practice and tests for migrants preparing for Russian exams.",
+  "overview": "Экзамены РФ offers training questions and tests with results, helping users prepare for exams. The app also includes a personal area and a record of completed tests.",
+  "cover": "projects/exams-rf/1.webp",
+  "images": [
+    "projects/exams-rf/1.webp",
+    "projects/exams-rf/2.webp",
+    "projects/exams-rf/3.webp",
+    "projects/exams-rf/4.webp",
+    "projects/exams-rf/5.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Тренировки и тесты для подготовки мигрантов к экзаменам в России.",
+      "description": "Тренировки и тесты для подготовки мигрантов к экзаменам в России.",
+      "overview": "«Экзамены РФ» предлагает тренировочные вопросы и тесты с результатами для подготовки к экзаменам. В приложении также есть личный кабинет и список пройденных тестов.",
+      "category": "Образование",
+      "keyFeatures": [
+        "Тренировочные вопросы",
+        "Тесты и результаты",
+        "История пройденных тестов"
+      ]
+    }
+  },
+  "category": "Education",
+  "stack": [
+    "Flutter",
+    "Firebase",
+    "BLoC"
+  ],
+  "tags": [
+    "Exam preparation",
+    "Education"
+  ],
+  "keyFeatures": [
+    "Practice questions",
+    "Tests and results",
+    "Completed test history"
+  ]
+}

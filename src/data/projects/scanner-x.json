@@ -1,0 +1,45 @@
+{
+  "slug": "scanner-x",
+  "title": "Scanner X",
+  "subtitle": "Document scanning, text recognition and QR tools.",
+  "description": "Document scanning, text recognition and QR tools.",
+  "overview": "Scanner X brings document capture and editing together with OCR, barcode scanning and file organisation. The app provides a mobile workspace for working with scanned documents.",
+  "cover": "projects/scanner-x/1.webp",
+  "images": [
+    "projects/scanner-x/1.webp",
+    "projects/scanner-x/2.webp",
+    "projects/scanner-x/3.webp",
+    "projects/scanner-x/4.webp",
+    "projects/scanner-x/5.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Сканирование документов, распознавание текста и QR-кодов.",
+      "description": "Сканирование документов, распознавание текста и QR-кодов.",
+      "overview": "Scanner X объединяет съёмку и редактирование документов с распознаванием текста, сканированием штрихкодов и организацией файлов. Приложение предоставляет мобильное рабочее пространство для сканов.",
+      "category": "Продуктивность",
+      "keyFeatures": [
+        "Съёмка и редактирование документов",
+        "Распознавание текста",
+        "Сканирование штрихкодов",
+        "Организация файлов"
+      ]
+    }
+  },
+  "category": "Productivity",
+  "stack": [
+    "Flutter",
+    "Google ML Kit"
+  ],
+  "tags": [
+    "Document scanning",
+    "OCR",
+    "QR"
+  ],
+  "keyFeatures": [
+    "Document capture and editing",
+    "Text recognition",
+    "Barcode scanning",
+    "File organisation"
+  ]
+}

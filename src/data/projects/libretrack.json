@@ -1,0 +1,53 @@
+{
+  "slug": "libretrack",
+  "title": "LibreTrack",
+  "subtitle": "Private parcel tracking across carriers.",
+  "description": "Private parcel tracking across carriers.",
+  "overview": "LibreTrack tracks postal items directly on the device using carrier accounts, without a third-party tracking service. It combines tracking history, background updates and notifications with barcode scanning, filtering and archiving.",
+  "cover": "projects/libretrack/1.webp",
+  "images": [
+    "projects/libretrack/1.webp",
+    "projects/libretrack/2.webp",
+    "projects/libretrack/3.webp",
+    "projects/libretrack/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Приватное отслеживание посылок разных перевозчиков.",
+      "description": "Приватное отслеживание посылок разных перевозчиков.",
+      "overview": "LibreTrack отслеживает отправления непосредственно на устройстве через аккаунты почтовых служб, без стороннего сервиса-посредника. Приложение объединяет историю перемещений, фоновые обновления и уведомления со сканированием штрихкодов, фильтрацией и архивом.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Интеграция с аккаунтами перевозчиков",
+        "История отслеживания и фоновые обновления",
+        "Сканирование штрихкодов",
+        "Фильтрация и архив отправлений"
+      ]
+    }
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/proninyaroslav/libretrack"
+    }
+  ],
+  "category": "Open Source",
+  "platforms": [
+    "Android",
+    "Linux"
+  ],
+  "stack": [
+    "Flutter"
+  ],
+  "tags": [
+    "Open Source",
+    "Parcel tracking",
+    "Privacy"
+  ],
+  "keyFeatures": [
+    "Carrier account integration",
+    "Tracking history and background updates",
+    "Barcode scanning",
+    "Filtering and archiving"
+  ]
+}

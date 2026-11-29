@@ -1,0 +1,43 @@
+{
+  "slug": "freely",
+  "title": "Freely",
+  "subtitle": "A dating app built around profiles and conversations.",
+  "description": "A dating app built around profiles and conversations.",
+  "overview": "Freely lets people discover profiles, manage their own information and communicate in chat. The Android app combines the discovery feed, profile screens and messaging in one experience.",
+  "cover": "projects/freely/1.webp",
+  "images": [
+    "projects/freely/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Приложение знакомств с анкетами и перепиской.",
+      "description": "Приложение знакомств с анкетами и перепиской.",
+      "overview": "Freely помогает знакомиться: пользователи просматривают анкеты, заполняют свой профиль и общаются в чате. В Android-приложении объединены лента знакомств, профили и переписка.",
+      "category": "Общение",
+      "keyFeatures": [
+        "Просмотр анкет",
+        "Управление профилем",
+        "Чат и переписка"
+      ]
+    }
+  },
+  "category": "Social",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android SDK",
+    "Jetpack Compose"
+  ],
+  "tags": [
+    "Dating",
+    "Messaging",
+    "Android"
+  ],
+  "keyFeatures": [
+    "Profile discovery",
+    "Profile management",
+    "Chat and messaging"
+  ]
+}

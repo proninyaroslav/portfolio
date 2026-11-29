@@ -1,0 +1,34 @@
+{
+  "slug": "merlin",
+  "title": "MERLIN",
+  "subtitle": "A mobile feed with scanning functionality.",
+  "description": "A mobile feed with scanning functionality.",
+  "overview": "MERLIN combines a feed-style home screen with a scanning flow. The project screens show browsing content and using search from the main interface.",
+  "cover": "projects/merlin/1.webp",
+  "images": [
+    "projects/merlin/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильная лента с функцией сканирования.",
+      "description": "Мобильная лента с функцией сканирования.",
+      "overview": "MERLIN объединяет главный экран с лентой и сценарий сканирования. На экранах проекта показаны просмотр контента и поиск в основном интерфейсе.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Лента контента",
+        "Поиск",
+        "Сканирование"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "tags": [
+    "Scanning",
+    "Feed"
+  ],
+  "keyFeatures": [
+    "Content feed",
+    "Search",
+    "Scanning"
+  ]
+}

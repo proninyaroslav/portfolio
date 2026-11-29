@@ -1,0 +1,37 @@
+{
+  "slug": "at-work",
+  "title": "At-Work",
+  "subtitle": "A mobile WebView client for At-Work.",
+  "description": "A mobile WebView client for At-Work.",
+  "overview": "A Flutter mobile client that opens the At-Work web service in an embedded browser and integrates push notifications.",
+  "cover": "projects/at-work/1.webp",
+  "images": [
+    "projects/at-work/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильный WebView-клиент At-Work.",
+      "description": "Мобильный WebView-клиент At-Work.",
+      "overview": "Мобильный клиент на Flutter открывает веб-сервис At-Work во встроенном браузере и поддерживает интеграцию push-уведомлений.",
+      "category": "Мобильное приложение",
+      "keyFeatures": [
+        "Встроенный веб-сервис",
+        "Push-уведомления"
+      ]
+    }
+  },
+  "category": "Mobile app",
+  "stack": [
+    "Flutter",
+    "WebView",
+    "Firebase"
+  ],
+  "tags": [
+    "Flutter",
+    "WebView"
+  ],
+  "keyFeatures": [
+    "Embedded web service",
+    "Push notifications"
+  ]
+}

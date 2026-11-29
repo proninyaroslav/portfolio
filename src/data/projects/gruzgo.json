@@ -1,0 +1,39 @@
+{
+  "slug": "gruzgo",
+  "title": "ГрузGO",
+  "subtitle": "A cargo taxi service for customers and drivers.",
+  "description": "A cargo taxi service for customers and drivers.",
+  "overview": "ГрузGO connects customers and drivers through a mobile cargo taxi workflow. The screens show creating an order, viewing its details and working with locations on a map.",
+  "cover": "projects/gruzgo/1.webp",
+  "images": [
+    "projects/gruzgo/1.webp",
+    "projects/gruzgo/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Сервис грузового такси для клиентов и водителей.",
+      "description": "Сервис грузового такси для клиентов и водителей.",
+      "overview": "ГрузGO объединяет клиентов и водителей в мобильном сервисе грузового такси. На экранах показаны создание заказа, его детали и работа с адресами на карте.",
+      "category": "Транспорт",
+      "keyFeatures": [
+        "Сценарии для клиентов и водителей",
+        "Заказы на перевозку",
+        "Карта и адреса"
+      ]
+    }
+  },
+  "category": "Transport",
+  "stack": [
+    "Flutter",
+    "BLoC"
+  ],
+  "tags": [
+    "Cargo",
+    "Maps"
+  ],
+  "keyFeatures": [
+    "Customer and driver workflows",
+    "Cargo orders",
+    "Map and locations"
+  ]
+}

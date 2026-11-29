@@ -1,0 +1,40 @@
+{
+  "slug": "imperial-ritual",
+  "title": "Imperial Ritual",
+  "subtitle": "A social platform with profiles and places.",
+  "description": "A social platform with profiles and places.",
+  "overview": "Imperial Ritual is a mobile social platform with profiles, search, photos and location-related pages. Its interface connects personal information with places and community content.",
+  "cover": "projects/imperial-ritual/1.webp",
+  "images": [
+    "projects/imperial-ritual/1.webp",
+    "projects/imperial-ritual/2.webp",
+    "projects/imperial-ritual/3.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Социальная платформа с профилями и местами.",
+      "description": "Социальная платформа с профилями и местами.",
+      "overview": "Imperial Ritual — мобильная социальная платформа с профилями, поиском, фотографиями и страницами мест. Интерфейс объединяет личную информацию, места и контент сообщества.",
+      "category": "Общение",
+      "keyFeatures": [
+        "Профили и поиск",
+        "Фотографии",
+        "Страницы мест"
+      ]
+    }
+  },
+  "category": "Social",
+  "stack": [
+    "Flutter",
+    "BLoC"
+  ],
+  "tags": [
+    "Social",
+    "Maps"
+  ],
+  "keyFeatures": [
+    "Profiles and search",
+    "Photos",
+    "Location-related pages"
+  ]
+}

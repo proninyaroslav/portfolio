@@ -1,0 +1,33 @@
+{
+  "slug": "waliot",
+  "title": "Waliot",
+  "subtitle": "GPS tracking with a map interface.",
+  "description": "GPS tracking with a map interface.",
+  "overview": "Waliot is a mobile tracking project that captures location and presents it on a map. The showcased screens focus on the map and the position of tracked devices.",
+  "cover": "projects/waliot/1.webp",
+  "images": [
+    "projects/waliot/1.webp",
+    "projects/waliot/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "GPS-мониторинг с картой.",
+      "description": "GPS-мониторинг с картой.",
+      "overview": "Waliot — мобильный проект для отслеживания местоположения и его отображения на карте. На представленных экранах показана карта и положение отслеживаемых устройств.",
+      "category": "Мониторинг местоположения",
+      "keyFeatures": [
+        "Отслеживание местоположения",
+        "Карта"
+      ]
+    }
+  },
+  "category": "Location tracking",
+  "tags": [
+    "GPS",
+    "Maps"
+  ],
+  "keyFeatures": [
+    "Location tracking",
+    "Map interface"
+  ]
+}

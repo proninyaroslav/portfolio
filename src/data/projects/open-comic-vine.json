@@ -1,0 +1,47 @@
+{
+  "slug": "open-comic-vine",
+  "title": "OpenComicVine",
+  "subtitle": "An open-source Android client for Comic Vine.",
+  "description": "An open-source Android client for Comic Vine.",
+  "overview": "OpenComicVine makes the Comic Vine wiki available on Android: users can browse characters, issues and volumes, explore recent additions, search and save favourites.",
+  "cover": "projects/open-comic-vine/1.webp",
+  "images": [
+    "projects/open-comic-vine/1.webp",
+    "projects/open-comic-vine/2.webp",
+    "projects/open-comic-vine/3.webp",
+    "projects/open-comic-vine/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Клиент Comic Vine для Android с открытым исходным кодом.",
+      "description": "Клиент Comic Vine для Android с открытым исходным кодом.",
+      "overview": "OpenComicVine переносит энциклопедию Comic Vine на Android: можно изучать персонажей, выпуски и серии, смотреть последние добавления, искать и сохранять избранное.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Персонажи, выпуски и серии",
+        "Поиск и новые материалы",
+        "Избранное"
+      ]
+    }
+  },
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/proninyaroslav/OpenComicVine"
+    }
+  ],
+  "category": "Open Source",
+  "platforms": [
+    "Android"
+  ],
+  "tags": [
+    "Open Source",
+    "Comics",
+    "Android"
+  ],
+  "keyFeatures": [
+    "Characters, issues and volumes",
+    "Search and recent additions",
+    "Favourites"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "kolab-notes",
+  "title": "Kolab Notes",
+  "subtitle": "Notes for Android with Kolab synchronisation.",
+  "description": "Notes for Android with Kolab synchronisation.",
+  "overview": "Kolab Notes is an Android note-taking app with integrated synchronisation through Kolab. The showcased screens focus on creating and editing a note.",
+  "cover": "projects/kolab-notes/1.webp",
+  "images": [
+    "projects/kolab-notes/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Заметки для Android с синхронизацией Kolab.",
+      "description": "Заметки для Android с синхронизацией Kolab.",
+      "overview": "Kolab Notes — приложение для создания заметок на Android со встроенной синхронизацией через Kolab. На представленных экранах показано создание и редактирование заметки.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Создание и редактирование заметок",
+        "Синхронизация с Kolab"
+      ]
+    }
+  },
+  "category": "Open Source",
+  "platforms": [
+    "Android"
+  ],
+  "tags": [
+    "Notes",
+    "Android",
+    "Kolab"
+  ],
+  "keyFeatures": [
+    "Create and edit notes",
+    "Kolab synchronisation"
+  ]
+}

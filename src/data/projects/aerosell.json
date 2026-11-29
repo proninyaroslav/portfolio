@@ -1,0 +1,39 @@
+{
+  "slug": "aerosell",
+  "title": "Aerosell",
+  "subtitle": "Flight and hotel booking on mobile.",
+  "description": "Flight and hotel booking on mobile.",
+  "overview": "A mobile travel service bringing flight and hotel search into one interface, with separate booking flows for each.",
+  "cover": "projects/aerosell/1.webp",
+  "images": [
+    "projects/aerosell/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Бронирование авиабилетов и отелей с телефона.",
+      "description": "Бронирование авиабилетов и отелей с телефона.",
+      "overview": "Мобильный туристический сервис объединяет поиск авиабилетов и отелей в одном интерфейсе, предоставляя отдельные сценарии бронирования.",
+      "category": "Путешествия",
+      "keyFeatures": [
+        "Поиск авиабилетов",
+        "Поиск отелей"
+      ]
+    }
+  },
+  "category": "Travel",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Android SDK"
+  ],
+  "tags": [
+    "Travel",
+    "Flights",
+    "Hotels"
+  ],
+  "keyFeatures": [
+    "Flight search",
+    "Hotel search"
+  ]
+}

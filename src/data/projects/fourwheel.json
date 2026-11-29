@@ -1,0 +1,38 @@
+{
+  "slug": "fourwheel",
+  "title": "Fourwheel",
+  "subtitle": "Mobile and web tools for a driving school.",
+  "description": "Mobile and web tools for a driving school.",
+  "overview": "A driving school system with a mobile app and an administration interface. The showcased work includes handling enquiries and bringing the workflow into the web interface.",
+  "cover": "projects/fourwheel/1.webp",
+  "images": [
+    "projects/fourwheel/1.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Мобильные и веб-инструменты для автошколы.",
+      "description": "Мобильные и веб-инструменты для автошколы.",
+      "overview": "Система автошколы включает мобильное приложение и административный интерфейс. В представленной работе показана обработка обращений и перенос этого сценария в веб-интерфейс.",
+      "category": "Образование",
+      "keyFeatures": [
+        "Мобильное приложение автошколы",
+        "Работа с обращениями",
+        "Веб-интерфейс администрирования"
+      ]
+    }
+  },
+  "category": "Education",
+  "stack": [
+    "Flutter",
+    "Firebase"
+  ],
+  "tags": [
+    "Driving school",
+    "CRM"
+  ],
+  "keyFeatures": [
+    "Driving school mobile app",
+    "Enquiry handling",
+    "Web administration interface"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "skizvpn",
+  "title": "SkizVPN",
+  "subtitle": "An Android VPN client based on Xray.",
+  "description": "An Android VPN client based on Xray.",
+  "overview": "SkizVPN is an open-source Android client built around Xray. It supports importing configurations by QR code or clipboard, measuring server latency, monitoring traffic and controlling the connection from a notification.",
+  "cover": "projects/skizvpn/1.webp",
+  "images": [
+    "projects/skizvpn/1.webp",
+    "projects/skizvpn/2.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "VPN-клиент для Android на базе Xray.",
+      "description": "VPN-клиент для Android на базе Xray.",
+      "overview": "SkizVPN — Android-клиент с открытым исходным кодом на базе Xray. Он поддерживает импорт конфигураций по QR-коду и из буфера обмена, проверку задержки серверов, просмотр трафика и управление подключением через уведомление.",
+      "category": "Open source",
+      "keyFeatures": [
+        "Импорт конфигураций по QR-коду и из буфера обмена",
+        "Проверка задержки серверов",
+        "Мониторинг трафика",
+        "Управление подключением через уведомление"
+      ]
+    }
+  },
+  "category": "Open Source",
+  "platforms": [
+    "Android"
+  ],
+  "stack": [
+    "Kotlin",
+    "Jetpack Compose",
+    "Xray"
+  ],
+  "tags": [
+    "VPN",
+    "Android",
+    "Open Source"
+  ],
+  "keyFeatures": [
+    "QR and clipboard configuration import",
+    "Server latency testing",
+    "Traffic monitoring",
+    "Connection control from notifications"
+  ]
+}

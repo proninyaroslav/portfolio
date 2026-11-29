@@ -1,0 +1,46 @@
+{
+  "slug": "cabinetly",
+  "title": "Cabinetly",
+  "subtitle": "A personal CRM for psychologists.",
+  "description": "A personal CRM for psychologists.",
+  "overview": "Cabinetly brings client records, appointments and session notes together in a calendar-based workspace. It also includes session templates and reminders to support day-to-day practice management.",
+  "cover": "projects/cabinetly/1.webp",
+  "images": [
+    "projects/cabinetly/1.webp",
+    "projects/cabinetly/2.webp",
+    "projects/cabinetly/3.webp",
+    "projects/cabinetly/4.webp",
+    "projects/cabinetly/5.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Персональная CRM для психологов.",
+      "description": "Персональная CRM для психологов.",
+      "overview": "Cabinetly объединяет карточки клиентов, встречи и записи о сессиях в рабочем пространстве с календарём. Шаблоны сессий и напоминания помогают организовать повседневную практику.",
+      "category": "Продуктивность",
+      "keyFeatures": [
+        "Карточки клиентов",
+        "Календарь и встречи",
+        "Записи и шаблоны сессий",
+        "Напоминания"
+      ]
+    }
+  },
+  "category": "Productivity",
+  "stack": [
+    "Flutter",
+    "Firebase",
+    "BLoC"
+  ],
+  "tags": [
+    "CRM",
+    "Psychology",
+    "Calendar"
+  ],
+  "keyFeatures": [
+    "Client records",
+    "Calendar and appointments",
+    "Session notes and templates",
+    "Reminders"
+  ]
+}
