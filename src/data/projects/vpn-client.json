@@ -30,5 +30,6 @@
   ],
   "platforms": [
     "Android"
-  ]
+  ],
+  "order": 350
 }

@@ -34,5 +34,6 @@
   "platforms": [
     "Android",
     "iOS"
-  ]
+  ],
+  "order": 230
 }

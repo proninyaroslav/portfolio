@@ -49,5 +49,6 @@
       "href": "https://github.com/proninyaroslav/SkizVPN"
     }
   ],
-  "role": "Original author and Android developer"
+  "role": "Original author and Android developer",
+  "order": 70
 }

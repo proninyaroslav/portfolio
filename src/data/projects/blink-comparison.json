@@ -51,5 +51,7 @@
     "Camera positioning assistance",
     "Optional reference image encryption"
   ],
-  "role": "Original author and developer"
+  "role": "Original author and developer",
+  "featured": true,
+  "order": 50
 }

@@ -35,5 +35,6 @@
     "Account top-ups",
     "T-Bank payment page integration"
   ],
-  "role": "Android payment integration"
+  "role": "Android payment integration",
+  "order": 330
 }

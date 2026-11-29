@@ -38,5 +38,6 @@
     "Health Connect integration",
     "Heart-rate data"
   ],
-  "role": "Android maintenance and device integration"
+  "role": "Android maintenance and device integration",
+  "order": 290
 }

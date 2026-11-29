@@ -22,7 +22,8 @@
         "Распознавание текста",
         "Считывание штрихкодов и QR-кодов",
         "Управление файлами и экспорт в PDF"
-      ]
+      ],
+      "role": "Полная разработка приложения по предоставленному дизайну"
     }
   },
   "category": "Productivity",
@@ -44,5 +45,7 @@
   "platforms": [
     "Android",
     "iOS"
-  ]
+  ],
+  "order": 80,
+  "role": "Full app development from supplied designs"
 }

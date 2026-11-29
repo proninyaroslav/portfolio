@@ -58,5 +58,7 @@
     "Barcode scanning",
     "Filtering and archiving"
   ],
-  "role": "Original author and developer"
+  "role": "Original author and developer",
+  "featured": true,
+  "order": 20
 }

@@ -40,5 +40,6 @@
     "KML import and export",
     "Manual coordinate entry"
   ],
-  "role": "Android development for map drawing and KML exchange"
+  "role": "Android development for map drawing and KML exchange",
+  "order": 130
 }

@@ -36,5 +36,6 @@
     "Live camera analysis",
     "Person detection",
     "Selectable alert sound and mute"
-  ]
+  ],
+  "order": 180
 }

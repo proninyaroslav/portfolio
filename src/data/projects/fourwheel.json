@@ -39,5 +39,6 @@
     "iOS",
     "Web"
   ],
-  "role": "CRM development for the web admin panel"
+  "role": "CRM development for the web admin panel",
+  "order": 280
 }

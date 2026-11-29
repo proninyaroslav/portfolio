@@ -23,7 +23,7 @@
         "Встроенный браузер",
         "Автоматическая распаковка архивов на Android 8.0+"
       ],
-      "role": "Android-разработчик"
+      "role": "Автор и Android-разработчик"
     }
   },
   "links": [
@@ -58,5 +58,6 @@
     "Built-in browser",
     "Automatic archive extraction on Android 8.0+"
   ],
-  "role": "Android developer"
+  "role": "Original author and Android developer",
+  "order": 60
 }

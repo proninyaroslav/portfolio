@@ -38,5 +38,7 @@
     "Chat with photo messages",
     "Unread indicators and push notifications"
   ],
-  "role": "Android development for chat and notifications"
+  "role": "Android development for chat and notifications",
+  "featured": true,
+  "order": 40
 }

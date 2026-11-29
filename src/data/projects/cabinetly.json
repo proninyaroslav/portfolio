@@ -45,5 +45,7 @@
     "Android",
     "iOS"
   ],
-  "role": "Flutter and Firebase development"
+  "role": "Flutter and Firebase development",
+  "featured": true,
+  "order": 30
 }

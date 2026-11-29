@@ -39,5 +39,6 @@
     "Kotlin",
     "Jetpack Compose"
   ],
-  "role": "Android client adaptation based on GPS Tracker"
+  "role": "Android client adaptation based on GPS Tracker",
+  "order": 300
 }

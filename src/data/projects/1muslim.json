@@ -37,5 +37,6 @@
     "On-device prayer time calculation",
     "Quran reader"
   ],
-  "role": "Android maintenance and prayer schedule improvements"
+  "role": "Android maintenance and prayer schedule improvements",
+  "order": 340
 }
