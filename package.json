@@ -12,7 +12,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/sitemap": "^3.7.6",
-    "astro": "^5.18.2",
+    "astro": "^7.4.13",
     "typescript": "^5.9.3"
   }
 }

@@ -4,7 +4,7 @@ Minimal static portfolio built with Astro, TypeScript and scoped CSS. It is desi
 
 ## Requirements
 
-- Node.js 20.3 or newer
+- Node.js 22.23.4 or newer
 - npm
 
 ## Local development
