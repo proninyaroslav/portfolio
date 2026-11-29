@@ -1,0 +1,38 @@
+{
+  "slug": "unbuyable-zone",
+  "title": "Unbuyable Zone",
+  "subtitle": "Embeddable quiz and rewards platform for partner apps",
+  "description": "A Flutter module for quizzes, polls, and predictions, with a rewards system and a web dashboard for partners.",
+  "overview": "Partners can integrate the quiz module into their existing apps. Players answer questions, vote in polls, and make predictions to earn points and stars. The module includes leaderboards and a trophy collection. Partners use the web dashboard to configure onboarding, schedule quizzes, and manage rewards and promotions.",
+  "cover": "projects/unbuyable-zone/1.webp",
+  "images": [
+    "projects/unbuyable-zone/2.webp",
+    "projects/unbuyable-zone/3.webp",
+    "projects/unbuyable-zone/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "subtitle": "Встраиваемая платформа квизов и наград для партнёрских приложений",
+      "description": "Flutter-модуль с квизами, опросами и прогнозами, системой наград и веб-панелью для партнёров.",
+      "overview": "Партнёры могут встроить модуль квизов в свои приложения. Игроки отвечают на вопросы, голосуют в опросах и делают прогнозы, зарабатывая очки и звёзды. В модуле есть рейтинги и коллекция кубков. В веб-панели партнёры настраивают вступительный квиз, планируют задания и управляют наградами и акциями.",
+      "category": "Квизы и программы лояльности",
+      "role": "Разработка Flutter-модуля и интерфейсов веб-панели",
+      "keyFeatures": [
+        "Квизы, опросы и прогнозы",
+        "Очки, звёзды, кубки и рейтинги",
+        "Веб-панель для настройки вступительного квиза, расписания и акций"
+      ]
+    }
+  },
+  "category": "Quizzes and loyalty",
+  "role": "Flutter module and admin dashboard development",
+  "platforms": ["Android", "iOS", "Web"],
+  "stack": ["Flutter", "Dart", "BLoC", "Next.js", "NestJS"],
+  "keyFeatures": [
+    "Quizzes, polls, and predictions",
+    "Points, stars, trophies, and leaderboards",
+    "Web dashboard for onboarding, scheduling, and promotions"
+  ],
+  "featured": true,
+  "order": 20
+}

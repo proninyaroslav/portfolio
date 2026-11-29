@@ -1,6 +1,7 @@
 {
   "slug": "libretorrent",
   "title": "LibreTorrent",
+  "featured": true,
   "order": 10,
   "subtitle": "Open-source torrent client for Android",
   "description": "A full-featured BitTorrent client for Android focused on privacy, flexibility and native platform integration.",

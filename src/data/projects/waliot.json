@@ -40,5 +40,5 @@
     "Jetpack Compose"
   ],
   "role": "Android client adaptation based on GPS Tracker",
-  "order": 300
+  "order": 200
 }

@@ -1,0 +1,38 @@
+{
+  "slug": "housing-utilities",
+  "title": "Housing & Utilities",
+  "subtitle": "Mobile app for residents and property managers",
+  "description": "A Flutter app for apartment buildings with utility meter readings, bills, vehicle passes, building news, polls, and chats.",
+  "overview": "Residents can submit meter readings, review their consumption history and utility bills, and request a vehicle pass for gated access. Building news, resident polls, and chats bring communication with the property management company into the app.",
+  "cover": "projects/housing-utilities/1.webp",
+  "images": [
+    "projects/housing-utilities/2.webp",
+    "projects/housing-utilities/3.webp",
+    "projects/housing-utilities/4.webp"
+  ],
+  "locales": {
+    "ru": {
+      "title": "ЖКХ",
+      "subtitle": "Мобильное приложение для жильцов и управляющих компаний",
+      "description": "Flutter-приложение для многоквартирных домов с показаниями счётчиков, квитанциями, пропусками, новостями, опросами и чатами.",
+      "overview": "Жильцы могут передавать показания счётчиков, смотреть историю потребления и квитанции, а также оформлять пропуска для въезда во двор. В приложении доступны новости дома, опросы жильцов и чаты для связи с управляющей компанией.",
+      "category": "Жилищно-коммунальные услуги",
+      "role": "Разработка мобильного приложения на Flutter",
+      "keyFeatures": [
+        "Передача показаний, статистика потребления и просмотр квитанций",
+        "Оформление пропусков для въезда во двор",
+        "Новости дома, опросы жильцов и чаты"
+      ]
+    }
+  },
+  "category": "Housing and utilities",
+  "role": "Flutter mobile app development",
+  "platforms": ["Android", "iOS"],
+  "stack": ["Flutter", "Dart", "BLoC"],
+  "keyFeatures": [
+    "Meter readings, consumption charts, and utility bills",
+    "Vehicle pass requests for gated access",
+    "Building news, resident polls, and chats"
+  ],
+  "order": 60
+}

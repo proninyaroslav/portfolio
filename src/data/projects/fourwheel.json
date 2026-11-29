@@ -1,22 +1,23 @@
 {
   "slug": "fourwheel",
-  "title": "Fourwheel",
+  "title": "4 Kolesa Driving School",
   "subtitle": "Mobile app and CRM for a driving school.",
   "description": "Mobile app and CRM for a driving school.",
-  "overview": "Fourwheel combines a mobile app for learners with a web admin panel for staff. The CRM work covered handling incoming enquiries, assigning them to staff and tracking follow-up in the admin panel.",
+  "overview": "4 Kolesa Driving School combines a mobile app for learners with a web admin panel for staff. The CRM work covered handling incoming enquiries, assigning them to staff and tracking follow-up in the admin panel.",
   "cover": "projects/fourwheel/1.webp",
   "locales": {
     "ru": {
       "subtitle": "Мобильное приложение и CRM для автошколы.",
       "description": "Мобильное приложение и CRM для автошколы.",
-      "overview": "Fourwheel объединяет мобильное приложение для учеников и веб-панель для сотрудников автошколы. В рамках работы над CRM в веб-панели реализованы приём заявок, назначение ответственных и отслеживание работы с заявками.",
+      "overview": "«Автошкола 4 Колеса» объединяет мобильное приложение для учеников и веб-панель для сотрудников автошколы. В рамках работы над CRM в веб-панели реализованы приём заявок, назначение ответственных и отслеживание работы с заявками.",
       "category": "Образование",
       "keyFeatures": [
         "Приложение для учеников",
         "Список заявок и назначение ответственных",
         "Веб-панель администрирования"
       ],
-      "role": "Разработка CRM для веб-панели администрирования"
+      "role": "Разработка CRM для веб-панели администрирования",
+      "title": "Автошкола «4 Колеса»"
     }
   },
   "category": "Education",
@@ -40,5 +41,24 @@
     "Web"
   ],
   "role": "CRM development for the web admin panel",
-  "order": 280
+  "featured": true,
+  "order": 30,
+  "images": [
+    "projects/fourwheel/2.webp",
+    "projects/fourwheel/3.webp"
+  ],
+  "links": [
+    {
+      "label": "Google Play",
+      "href": "https://play.google.com/store/apps/details?id=com.mycompany.fourwheels"
+    },
+    {
+      "label": "App Store",
+      "href": "https://apps.apple.com/ru/app/id6575381793"
+    },
+    {
+      "label": "RuStore",
+      "href": "https://www.rustore.ru/catalog/app/com.mycompany.fourwheels"
+    }
+  ]
 }
