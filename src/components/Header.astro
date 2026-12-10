@@ -1,5 +1,6 @@
 ---
 import { getCopy, localeStorageKey, type Locale } from "../data/i18n";
+import { site } from "../data/site";
 interface Props { locale: Locale; path: string }
 const { locale, path } = Astro.props;
 const copy = getCopy(locale);
@@ -16,6 +17,8 @@ const localeHomePath = `${base}${locale}/`;
     <nav aria-label="Primary navigation">
       <a href={`${base}${locale}/projects`}>{copy.navigation.projects}</a>
       <a href={`${localeHomePath}#about`}>{copy.navigation.about}</a>
+      <a href={site.links.github} target="_blank" rel="noreferrer">{copy.navigation.github}</a>
+      <a href={`${localeHomePath}#contact`}>{copy.navigation.contact}</a>
     </nav>
     <span class="locale" aria-label="Language switcher"><a class:list={["locale-link", { active: locale === "en" }]} data-locale="en" href={localizedPath("en")} aria-current={locale === "en" ? "page" : undefined}>EN</a><span>/</span><a class:list={["locale-link", { active: locale === "ru" }]} data-locale="ru" href={localizedPath("ru")} aria-current={locale === "ru" ? "page" : undefined}>RU</a></span>
   </div>

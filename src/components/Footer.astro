@@ -1,28 +1,158 @@
 ---
 import { getCopy, type Locale } from "../data/i18n";
+import { site } from "../data/site";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const copy = getCopy(locale);
 ---
 
-<footer class="footer">
+<footer id="contact" class="footer">
+  <div class="shell footer-inner">
+    <div>
+      <p class="eyebrow">{copy.footer.contact}</p>
+      <h2>{copy.footer.heading}<br />{copy.footer.headingAccent}</h2>
+    </div>
+    <div class="footer-links">
+      <a href={site.links.github} target="_blank" rel="noreferrer"
+        >GitHub <span>↗</span></a
+      >
+      <a href={site.links.kwork} target="_blank" rel="noreferrer"
+        >KWork <span>↗</span></a
+      >
+      <a href={site.links.telegram} target="_blank" rel="noreferrer"
+        >Telegram <span>↗</span></a
+      >
+      <div class="email-contact">
+        <button class="email-trigger" type="button" data-email-trigger>
+          Email <span>↗</span>
+        </button>
+        <span class="email-address" data-email-address hidden></span>
+        <button class="copy-email" type="button" data-copy-email data-copied-label={copy.footer.copied} hidden>{copy.footer.copy}</button>
+      </div>
+    </div>
+  </div>
   <div class="shell footer-bottom">
-    <span>© {new Date().getFullYear()} {copy.name}</span>
-    <span>{copy.footer.builtWith}</span>
+    <span>© {new Date().getFullYear()} {copy.name}</span><span
+      >{copy.footer.builtWith}</span
+    >
   </div>
 </footer>
+
+<script>
+  const emailTrigger = document.querySelector<HTMLButtonElement>("[data-email-trigger]");
+  const emailAddress = document.querySelector<HTMLSpanElement>("[data-email-address]");
+  const copyEmail = document.querySelector<HTMLButtonElement>("[data-copy-email]");
+
+  const user = "proninyaroslav";
+  const domain = "gmail";
+  const tld = "com";
+
+  emailTrigger?.addEventListener("click", () => {
+    if (!emailAddress || !copyEmail) return;
+
+    emailAddress.textContent = `${user}@${domain}.${tld}`;
+    emailAddress.hidden = false;
+    copyEmail.hidden = false;
+  });
+
+  copyEmail?.addEventListener("click", async () => {
+    if (!emailAddress?.textContent || !navigator.clipboard) return;
+
+    try {
+      await navigator.clipboard.writeText(emailAddress.textContent);
+      copyEmail.textContent = copyEmail.dataset.copiedLabel ?? copyEmail.textContent;
+    } catch {
+      // The address remains visible for manual copying if clipboard permission is denied.
+    }
+  });
+</script>
 
 <style>
   .footer {
     background: var(--footer-bg);
-    color: var(--footer-muted);
+    color: var(--footer-text);
     margin-top: clamp(5rem, 12vw, 10rem);
-    padding: 1.5rem 0;
+    padding: clamp(3.5rem, 8vw, 7rem) 0 1.5rem;
   }
-  .footer-bottom {
+  .footer-inner {
     display: flex;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 2rem;
+    align-items: flex-end;
+  }
+  .eyebrow {
+    color: var(--footer-accent);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    margin: 0 0 1rem;
+  }
+  h2 {
+    font-size: clamp(2.4rem, 5vw, 5.2rem);
+    letter-spacing: -0.06em;
+    line-height: 0.94;
+    margin: 0;
+  }
+  .footer-links {
+    display: grid;
+    gap: 0.9rem;
+    min-width: 11rem;
+  }
+  .footer-links a,
+  .email-trigger,
+  .copy-email {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 1px solid var(--footer-line);
+    color: var(--footer-text);
+  }
+  .footer-links a:hover,
+  .email-trigger:hover,
+  .copy-email:hover {
+    color: var(--footer-link-hover);
+  }
+  .email-contact {
+    border-bottom: 1px solid var(--footer-line);
+    padding-bottom: 0.55rem;
+  }
+  .email-trigger,
+  .copy-email {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+    padding: 0;
+    width: 100%;
+  }
+  .email-address {
+    display: block;
+    margin-top: 0.65rem;
+  }
+  .copy-email {
+    margin-top: 0.65rem;
+  }
+  .footer-bottom {
+    border-top: 1px solid var(--footer-line);
+    color: var(--footer-muted);
+    display: flex;
+    justify-content: space-between;
     font-size: 0.75rem;
+    margin-top: 4rem;
+    padding-top: 1rem;
+  }
+  @media (max-width: 600px) {
+    .footer-inner {
+      display: grid;
+      align-items: start;
+    }
+    .footer-links {
+      width: 100%;
+    }
+    .footer-bottom {
+      margin-top: 3rem;
+    }
   }
 </style>
